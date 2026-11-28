@@ -1,8 +1,23 @@
 {
-  "updatedAt": "2026-11-27T17:26:55.324Z",
+  "updatedAt": "2026-11-28T16:09:46.255Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
+    {
+      "id": "jobs-recJ83IfvoaUOF4sb",
+      "title": "Recruiter, Hiring and Talent Operations",
+      "organisation": "Outcapped",
+      "category": "Jobs",
+      "location": "Remote (Global)",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll remove operational burden from impact-driven teams so they can focus on mission-critical work.\n* Handle complex administrative and operational tasks that currently consume their time.\n* Build systems and solve operational bottlenecks that enable breakthrough research and policy outcomes.\n* Support multiple AI safety and policy teams, multiplying your impact across the field.\n* Maintain standards of excel",
+      "url": "https://www.outcapped.com/outcapped-careers/?ashby_jid=f01d2541-ac54-4614-99cd-137481667431",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience)",
+      "status": "Check source"
+    },
     {
       "id": "jobs-recV22GOxhQ4NHjou",
       "title": "Communications and Advocacy Officer",
@@ -1834,21 +1849,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recusysFvzIpEfQ79",
-      "title": "Postdoctoral Research Associate, Economics of Technological Change",
-      "organisation": "Oxford University, Oxford Martin School",
-      "category": "Jobs",
-      "location": "Oxford, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll contribute to quantitative research on technological progress and drivers of change, focusing on net zero transition and artificial intelligence.\n* Lead preparation of peer-reviewed publications using advanced research methodologies.\n* Analyse complex datasets to understand how technologies innovate, diffuse and evolve.\n* Develop research proposals and funding applications to support programme objectives",
-      "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=189392",
-      "source": "AISafety.com",
-      "experience": "Entry-level",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recyliVimFsrDZ6HD",
       "title": "Data Analyst 3, Responsible Artificial Intelligence Safety and Education",
       "organisation": "New York State, Department of Financial Services",
@@ -2146,6 +2146,21 @@
       "url": "https://kairos-project.org/careers/regional-organizer",
       "source": "AISafety.com",
       "experience": "Multiple experience levels",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recUdoHAzSSYHFLo1",
+      "title": "Head of Hiring",
+      "organisation": "GovAI",
+      "category": "Jobs",
+      "location": "London, UK; Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead GovAI's hiring efforts to identify and recruit exceptional talent for staff and fellowship positions.\n* Work with leadership to define role requirements, develop scorecards, and design effective assessment methods.\n* Oversee hiring rounds across programmes, maintaining selection quality, efficiency, and positive candidate experiences.\n* Improve hiring processes using evidence and feedback to enhance",
+      "url": "https://www.governance.ai/post/head-of-hiring",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
       "status": "Check source"
     },
     {
@@ -3526,21 +3541,6 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/111635257626632902-research-scientist-biosecurity-deepmind?company=DeepMind&page=2",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recbdhJXAxFpCQyvN",
-      "title": "Research Engineer, Biosecurity, DeepMind",
-      "organisation": "Google DeepMind",
-      "category": "Jobs",
-      "location": "London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll combine frontier ML research with software engineering to build tools and models that mitigate biological risks.\n* Design and implement novel algorithms and ML methods to address biosecurity research questions.\n* Contribute to pioneering research on AI and biosecurity, supporting publications and product development.\n* Collaborate with researchers and engineers to prototype, experiment, and scale AI rese",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/99615121633878726-research-engineer-biosecurity-deepmind?company=DeepMind",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -6259,6 +6259,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recvRalwKt9ElOyUv",
+      "title": "Research Scientist",
+      "organisation": "Eleos AI Research",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll conduct foundational and applied machine learning research into potential well-being and moral status of AI systems.\n* Design and conduct empirical research on AI well-being, including LLM preferences, values, introspection, and valence representation.\n* Collaborate with external researchers across AI welfare and safety ecosystems on empirical and conceptual research.\n* Write papers, blog posts, and pres",
+      "url": "https://jobs.ashbyhq.com/eleos/d9ba4f7e-fb9d-4f62-81bb-d26aac352cf1",
+      "source": "AISafety.com",
+      "experience": "Multiple experience levels",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recVlGCm5LBCGdgIW",
       "title": "Field Specialist, AI Hardware Security and Verification",
       "organisation": "Amodo Design",
@@ -6569,21 +6584,6 @@
       "availableFrom": null,
       "detail": "* In this role, you'll provide administrative, office, and customer support to staff and researchers in a shared workspace.\n* Welcome visitors and program participants, register them in our systems, and conduct orientation tours.\n* Manage researcher support requests, troubleshoot office issues, and coordinate travel and lodging for guests.\n* Staff workshops and events, handling setup, takedown, and addressing emergent issues.\n",
       "url": "https://jobs.gem.com/constellation-institute/am9icG9zdDqxoacfT7wTtTjafichUXMj",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recJ83IfvoaUOF4sb",
-      "title": "Recruiter, Hiring and Talent Operations",
-      "organisation": "Outcapped",
-      "category": "Jobs",
-      "location": "Remote (Global)",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll remove operational burden from impact-driven teams so they can focus on mission-critical work.\n* Handle complex administrative and operational tasks that currently consume their time.\n* Build systems and solve operational bottlenecks that enable breakthrough research and policy outcomes.\n* Support multiple AI safety and policy teams, multiplying your impact across the field.\n* Maintain standards of excel",
-      "url": "https://www.outcapped.com/outcapped-careers/?ashby_jid=f01d2541-ac54-4614-99cd-137481667431",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
       "status": "Check source"
@@ -8329,6 +8329,21 @@
       "status": "Check source"
     },
     {
+      "id": "training-reckceLSClvwrSr9G",
+      "title": "Frontier AI Security Training (FAST): India 2027",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Bengaluru, India",
+      "deadline": "2026-11-30",
+      "startDate": "2027-02-01",
+      "availableFrom": null,
+      "detail": "Program by the Singapore AI Safety Hub (SASH) and Secure AI Futures Lab (SAFL) for security and ML practitioners. Includes hands-on labs on AI control, open-weight security, and compute verification.",
+      "url": "https://www.fast-training.ai/?track=technical&location=india",
+      "source": "AISafety.com",
+      "experience": "Mid",
+      "status": "Check source"
+    },
+    {
       "id": "training-reckjoC9BgXtFz1I9",
       "title": "AI Evaluation Programme: 2027",
       "organisation": "",
@@ -9424,16 +9439,16 @@
       "status": "Check source"
     },
     {
-      "id": "events-recYuZEZoXdNuwJHJ",
-      "title": "Gen Stream Demo Day and Reception",
-      "organisation": "Gen Stream",
+      "id": "events-rec3VkYtNgQtgTZWw",
+      "title": "Communicating AI Safety: Conversations on Effective Practices",
+      "organisation": "Communicating AI Safety",
       "category": "Events",
-      "location": "Oxford, UK",
-      "deadline": "2026-11-27",
-      "startDate": "2026-11-27",
+      "location": "Online",
+      "deadline": "2026-12-01",
+      "startDate": "2026-12-01",
       "availableFrom": null,
-      "detail": "Demo day where 15 professionals moving into generalist AI safety roles each pitch a project set by an AI safety organization. For people working in the field, especially those who hire, contract, or fund generalists.",
-      "url": "https://luma.com/kqxqxvkd",
+      "detail": "Conversation with Caitlin Borke, former Creative Director in the US Senate, on making complex, high-stakes issues accessible and what works and what doesn't in communicating AI safety. Includes a curated audience Q&A.",
+      "url": "https://luma.com/gfisz4pf",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -9509,6 +9524,51 @@
       "availableFrom": null,
       "detail": "Covers the many specialties within AI safety and how to contribute, with panelists from RAND, the Midas Project, and EquiStamp. Followed by networking.",
       "url": "https://luma.com/hhboalu1",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-rec2UnNJPLlLC0oF1",
+      "title": "China’s AI Safety and Open-Weight Governance",
+      "organisation": "International Association for Safe & Ethical AI (IASEAI)",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2026-12-02",
+      "startDate": "2026-12-02",
+      "availableFrom": null,
+      "detail": "Kwan Yee Ng, Oskar Galeev, and Gabriel Wagner present Concordia AI’s six-stage framework for managing risks from open-weight frontier models. Also covers its 2026 State of AI Safety in China report.",
+      "url": "https://us06web.zoom.us/webinar/register/WN_hhtaemiKTaCGdO8uG3Hgzg",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-rec4HI1DEzdR4YgwS",
+      "title": "MATS London Winter 2026 Symposium",
+      "organisation": "MATS",
+      "category": "Events",
+      "location": "London, UK",
+      "deadline": "2026-12-03",
+      "startDate": "2026-12-03",
+      "availableFrom": null,
+      "detail": "Research presentations, Q&A, and conversation with current and past fellows. Includes a poster session and spotlight talks on governance, security, and empirical research – followed by a mixer.",
+      "url": "https://luma.com/388yn4yw",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recjkYQ8MKqYmEpGn",
+      "title": "PauseAI Portugal Call",
+      "organisation": "PauseAI",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2026-12-03",
+      "startDate": "2026-12-03",
+      "availableFrom": null,
+      "detail": "Casual session for people concerned about catastrophic risk from AI, its rapid development, and lack of oversight. Explores whether the country could have its own PauseAI group, with strategy and next steps for action.",
+      "url": "https://luma.com/b4lfbbji",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -9679,6 +9739,21 @@
       "status": "Check source"
     },
     {
+      "id": "events-recG2Sf7H73CZ2STE",
+      "title": "Rally to Ban Recursive Self-Improvement – Washington D.C.",
+      "organisation": "People for a Pause",
+      "category": "Events",
+      "location": "Washington D.C., USA",
+      "deadline": "2026-12-09",
+      "startDate": "2026-12-09",
+      "availableFrom": null,
+      "detail": "Rally calling on Congress to ban recursive self-improvement – AI fully autonomously improving itself and creating its own successors.",
+      "url": "https://luma.com/4nu3rkg4",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "events-recZeoCahsziELpae",
       "title": "Racing to the Abyss? On the Future and Risks of AI",
       "organisation": "EA Ghent",
@@ -9704,6 +9779,21 @@
       "availableFrom": null,
       "detail": "Two conversation-led sessions for NGO staff, activists, and volunteers, who can join one or both. Maps how AI shifts power and where the public loses its say, then turns concern into campaign angles and next steps.",
       "url": "https://vialattea.org/workshops/",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recAIc9kU359iI9HC",
+      "title": "AI Safety Informal Dinner · NeurIPS Paris",
+      "organisation": "Archana Vaidheeswaran",
+      "category": "Events",
+      "location": "Paris, France",
+      "deadline": "2026-12-10",
+      "startDate": "2026-12-10",
+      "availableFrom": null,
+      "detail": "Brings together people working on or curious about alignment, interpretability, evals, security, or governance to get to know each other outside a poster session. No talks, panels, or slides.",
+      "url": "https://luma.com/ethriy47",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
