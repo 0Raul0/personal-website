@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:09:46.255Z",
+  "updatedAt": "2026-11-29T16:14:02.880Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -8244,7 +8244,7 @@
       "organisation": "",
       "category": "Fellowships & training",
       "location": "Online",
-      "deadline": "2026-11-30",
+      "deadline": "2026-12-04",
       "startDate": "2026-12-07",
       "availableFrom": null,
       "detail": "Course by Lens Academy for professionals moving into AI safety and fellowship applicants. Covers where people disagree, what success would look like, what makes the problem hard, and what approaches exist.",
