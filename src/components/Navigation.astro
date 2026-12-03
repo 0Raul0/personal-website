@@ -6,8 +6,8 @@ const { label } = Astro.props;
 const items = [
   { label: 'About', href: '/' },
   { label: 'Blog', href: '/blog' },
-  { label: 'Literature Review', href: '/literature-review' },
   { label: 'Oxford Essays', href: '/oxford-essays' },
+  { label: 'Literature Review', href: '/literature-review' },
 ];
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 ---

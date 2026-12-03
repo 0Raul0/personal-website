@@ -31,8 +31,8 @@ The About page uses a text column on the left and three locally served black-and
 
 - `/`: About
 - `/blog`: Blog, from `src/content/blog/`
-- `/literature-review`: Literature Review, from `src/content/literature-review/`
 - `/oxford-essays`: Oxford Essays, from `src/content/oxford-essays/`
+- `/literature-review`: Literature Review, from `src/content/literature-review/`
 
 The `.gitkeep` files preserve empty directories without adding entries. Add a `.md` file to the appropriate directory:
 
