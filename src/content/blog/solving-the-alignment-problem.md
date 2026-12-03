@@ -5,6 +5,6 @@ date: 2026-11-17
 draft: false
 ---
 
-*Essay in progress.*
+_Essay in progress._
 
 This essay will ask whether we should expect to solve the alignment problem at all, considering the limits of our ability to understand, evaluate, and reliably direct increasingly capable AI systems.

@@ -17,11 +17,7 @@ const date = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UT
 );
 ---
 
-<PageLayout
-  title={entry.data.title}
-  description={entry.data.description}
-  eyebrow="Oxford Essays"
->
+<PageLayout title={entry.data.title} description={entry.data.description} eyebrow="Oxford Essays">
   <article>
     <time class="post-meta" datetime={entry.data.date.toISOString()}>{date}</time>
     <div class="prose"><Content /></div>

@@ -1,6 +1,6 @@
 ---
-title: "‘Sartre’s examples of bad faith are so diverse they can hardly represent instances of one phenomenon.’ Discuss."
-description: "An argument that the diversity of Sartre’s examples reveals the shared structure of bad faith."
+title: '‘Sartre’s examples of bad faith are so diverse they can hardly represent instances of one phenomenon.’ Discuss.'
+description: 'An argument that the diversity of Sartre’s examples reveals the shared structure of bad faith.'
 date: 2026-12-03
 draft: false
 ---

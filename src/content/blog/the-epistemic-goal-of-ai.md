@@ -5,6 +5,6 @@ date: 2026-11-17
 draft: false
 ---
 
-*Essay in progress.*
+_Essay in progress._
 
 This essay will consider what we should want from AI as an epistemic tool: not just accurate answers, but whether AI systems should help people reason independently, encounter relevant disagreement, and retain the ability to evaluate claims for themselves.

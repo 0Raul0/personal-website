@@ -1,6 +1,6 @@
 ---
-title: "Are we as free as Sartre says we are?"
-description: "A critique of Sartre’s radical freedom on phenomenological and metaphysical grounds."
+title: 'Are we as free as Sartre says we are?'
+description: 'A critique of Sartre’s radical freedom on phenomenological and metaphysical grounds.'
 date: 2026-12-03
 draft: false
 ---
