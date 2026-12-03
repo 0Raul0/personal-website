@@ -240,6 +240,24 @@ img {
     margin: 1.6em 0;
   }
 
+  .essay-figure {
+    margin: 2em 0;
+
+    img {
+      display: block;
+      height: auto;
+      margin: 0;
+      filter: none;
+    }
+
+    figcaption {
+      font-size: 14px;
+      line-height: 1.5;
+      padding-top: 10px;
+      border-top: 1px solid $border-color;
+    }
+  }
+
   ul,
   ol {
     padding-left: 1.4em;
