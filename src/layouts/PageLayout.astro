@@ -9,14 +9,23 @@ interface Props {
   eyebrow?: string;
   heroImage?: string;
   pageTitle?: string;
+  noindex?: boolean;
   variant?: 'default' | 'about';
 }
 
-const { title, description, eyebrow, heroImage, pageTitle, variant = 'default' } = Astro.props;
+const {
+  title,
+  description,
+  eyebrow,
+  heroImage,
+  pageTitle,
+  noindex = false,
+  variant = 'default',
+} = Astro.props;
 const headTitle = pageTitle ?? `${title} — Raul Sheth`;
 ---
 
-<BaseLayout title={headTitle} description={description} image={heroImage}>
+<BaseLayout title={headTitle} description={description} image={heroImage} noindex={noindex}>
   <div class="page">
     <header class="page-nav">
       <a class="page-nav__brand" href="/" aria-label="Raul Sheth — home">

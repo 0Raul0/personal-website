@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import ArticleList from '../../components/ArticleList.astro';
+
+const entries = (await getCollection('oxfordEssays', ({ data }) => !data.draft)).sort(
+  (a, b) => +b.data.date - +a.data.date || a.id.localeCompare(b.id),
+);
+---
+
+<PageLayout
+  title="Oxford Essays"
+  eyebrow="04 / Essays"
+  description="Selected essays written during my time studying Computer Science and Philosophy at Oxford."
+>
+  <ArticleList
+    entries={entries}
+    basePath="/oxford-essays"
+    emptyMessage="Essays will appear here as I add them."
+  />
+</PageLayout>

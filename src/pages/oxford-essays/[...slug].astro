@@ -1,0 +1,30 @@
+---
+import { getCollection, render } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('oxfordEssays', ({ data }) => !data.draft);
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+interface Props {
+  entry: CollectionEntry<'oxfordEssays'>;
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const date = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(
+  entry.data.date,
+);
+---
+
+<PageLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  eyebrow="Oxford Essays"
+>
+  <article>
+    <time class="post-meta" datetime={entry.data.date.toISOString()}>{date}</time>
+    <div class="prose"><Content /></div>
+  </article>
+  <p class="back-link"><a href="/oxford-essays">← Back to Oxford Essays</a></p>
+</PageLayout>

@@ -18,4 +18,9 @@ const literatureReview = defineCollection({
   schema: articleSchema,
 });
 
-export const collections = { blog, literatureReview };
+const oxfordEssays = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/oxford-essays' }),
+  schema: articleSchema,
+});
+
+export const collections = { blog, literatureReview, oxfordEssays };

@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 interface Props {
-  entries: (CollectionEntry<'blog'> | CollectionEntry<'literatureReview'>)[];
+  entries: CollectionEntry<'blog' | 'literatureReview' | 'oxfordEssays'>[];
   basePath: string;
   emptyMessage: string;
 }

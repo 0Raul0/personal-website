@@ -19,7 +19,7 @@ The static build is written to `dist/`. The production domain remains `https://r
 
 ## Header logo
 
-The header uses `public/images/raul-sheth-logo.png`, a transparent PNG isolated from the handwritten name on page 2 of the supplied notebook PDF. It is shared across all three sections and links back to About. The notebook itself is not included in the repository.
+The header uses `public/images/raul-sheth-logo.png`, a transparent PNG isolated from the handwritten name on page 2 of the supplied notebook PDF. It is shared across the site and links back to About. The notebook itself is not included in the repository.
 
 The browser-tab icon uses the handwritten R and S together in `public/favicon-rs.png`, with light lettering on a dark background for readability at small sizes.
 
@@ -32,8 +32,9 @@ The About page uses a text column on the left and three locally served black-and
 - `/`: About
 - `/blog`: Blog, from `src/content/blog/`
 - `/literature-review`: Literature Review, from `src/content/literature-review/`
+- `/oxford-essays`: Oxford Essays, from `src/content/oxford-essays/`
 
-Both collections start empty. Their `.gitkeep` files preserve the directories without adding entries. Add a `.md` file to the appropriate directory:
+The `.gitkeep` files preserve empty directories without adding entries. Add a `.md` file to the appropriate directory:
 
 ```md
 ---
@@ -53,6 +54,8 @@ The filename supplies the article URL, for example `src/content/blog/first-note.
 Based on [Self Esteem](https://github.com/m-durana/self-esteem-astro), an Astro adaptation of Aysenur Turk’s editorial layout. See `LICENSE` and `STYLEGUIDE.md`.
 
 ## AI safety opportunities
+
+The `/opportunities` page is unlisted in the site navigation and sitemap, with a `noindex` directive. It remains publicly accessible by direct URL, not password-protected.
 
 The /opportunities page combines a small list of selected entry points in `src/data/opportunities-curated.json` with an automatically updated public feed in `src/data/opportunities-live.json`. It covers jobs, fellowships and training, research projects, self-study courses, events and funding. Entries with known passed deadlines are hidden, and undated jobs always say to check the source. Selected entries are not automatically checked for closure; edit or remove them as needed.
 
