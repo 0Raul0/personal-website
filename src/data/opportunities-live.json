@@ -1,8 +1,128 @@
 {
-  "updatedAt": "2026-12-07T20:44:33.442Z",
+  "updatedAt": "2026-12-08T19:29:56.187Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
+    {
+      "id": "jobs-recNYGr7YvXdXhQ0n",
+      "title": "Director of Operations",
+      "organisation": "CivAI",
+      "category": "Jobs",
+      "location": "Remote (USA); San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll be CivAI's first full-time operations hire, owning its finances, compliance, people and logistics.\n* Manage budgeting, forecasting, cash planning and annual audits.\n* Oversee legal compliance, payroll, benefits, onboarding and people operations.\n* Organise travel, events and workshops, and manage lawyers, accountants and other vendors.\n* Build the internal systems and tools CivAI needs to scale quickly.",
+      "url": "https://civai.org/jobs?ashby_jid=c829a822-8ef0-456a-a0f4-0792fe7c3bbc",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-reclP8Cv9FLkTxKlS",
+      "title": "Chief of Staff to the Co-Founder",
+      "organisation": "Center for Humane Technology",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll be the strategic and operational partner to the co-founder, helping focus his time and influence on the highest-leverage opportunities.\n* Shape strategy and identify opportunities across AI policy, industry and public discourse.\n* Manage relationships with AI industry leaders, policymakers, journalists, filmmakers and heads of state.\n* Write briefs, memos and speeches.\n* Build and run the executive offic",
+      "url": "https://www.humanetech.com/careers/chief-of-staff-to-tristan-harris",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recm1dZA4GpEHOjuT",
+      "title": "State Policy Director",
+      "organisation": "Americans for Responsible Innovation",
+      "category": "Jobs",
+      "location": "Washington, DC metro area, USA; San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll set the policy direction for ARI's state-level AI advocacy and lead its State Policy Cell.\n* Work with ARI's state government affairs team to set priorities for its work in state legislatures.\n* Keep ARI's state and federal AI policy positions aligned across its policy portfolios.\n* Shape state bills before and after text exists, and advise in meetings with legislators and their staff.\n* Manage and devel",
+      "url": "https://ari.us/careers/?gh_jid=4538536009",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recygkO4oKebgQRvW",
+      "title": "Talent Lead",
+      "organisation": "SaferAI",
+      "category": "Jobs",
+      "location": "Paris, France; London, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll own SaferAI's hiring process end to end, from screening to signed offer.\n* Run hiring rounds for research, engineering, technical governance and policy roles, including screening calls.\n* Build work tasks, structured interviews and scorecards with team leads, and run interviewer calibration.\n* Source strong candidates and test with data which parts of the process predict good hires.\n* Set up probation an",
+      "url": "https://www.safer-ai.org/jobs/talent-lead",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recSGh4tIfaEEHH68",
+      "title": "Policy Director / Senior Policy Director, Frontier Safety, Accountability and Preparedness",
+      "organisation": "Americans for Responsible Innovation",
+      "category": "Jobs",
+      "location": "Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead ARI's portfolio on frontier AI safety, accountability and preparedness, and the analysts who work on it.\n* Set the portfolio's direction and own the quality of everything it produces.\n* Design original policy frameworks on testing and evaluation, incident reporting, liability and preparedness for severe AI incidents.\n* Coach and mentor the policy analysts who report to you.\n* Serve as a public voice",
+      "url": "https://ari.us/careers/?gh_jid=4538453009",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recbmQ4fsttei89fT",
+      "title": "Associate Research Professor, Digital Minds and AI Welfare",
+      "organisation": "Cambridge University, Leverhulme Centre for the Future of Intelligence",
+      "category": "Jobs",
+      "location": "Cambridge, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll provide senior leadership for a new technical programme on measuring and modelling AI welfare.\n* Set the research agenda and methods for Cambridge Digital Minds' technical and quantitative work.\n* Mentor the researchers who carry out the programme's day-to-day research.\n* Build external collaborations and seek research funding for the programme.\n* Supervise research and contribute teaching to the MPhil i",
+      "url": "https://www.cam.ac.uk/jobs/associate-research-professor-part-time-fixed-term-go51914",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recPyGBLxyWqdL8MD",
+      "title": "Staff Writer / Contract Writer",
+      "organisation": "Firewall Action",
+      "category": "Jobs",
+      "location": "New York, NY, USA; Washington, DC metro area, USA; San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll research and write content that explains AI and its risks to millions of people.\n* Write scripts for two-minute reels and for longer video essays, talk shows and mini documentaries.\n* Draft press copy, long-form articles, op-eds and speeches.\n* Research topics across politics, policy, technology and culture, and turn your findings into public-facing material.\n* Generate your own content ideas and liaise ",
+      "url": "https://docs.google.com/document/d/1OfmahmVRZtBdDDf5JYouz1pqBT3n3w3F-AgugzLzpJM/edit?tab=t.0#heading=h.afc8xep0jrv4",
+      "source": "AISafety.com",
+      "experience": "Entry-level, Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recxPmBTi0EZHVfZs",
+      "title": "Researcher, Safety",
+      "organisation": "Thinking Machines",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll research how to make the company's models safe and trustworthy, focusing on how they refuse or engage with harmful and dual-use requests.\n* Develop data filtering methods for pre-training.\n* Apply post-training safety methods such as RLHF and RLAIF.\n* Build safety evaluations, especially for long-horizon and agentic tasks.\n* Generate synthetic data to sharpen refusal boundaries and red-team models to fin",
+      "url": "https://thinkingmachines.ai/careers/research-safety/",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
     {
       "id": "jobs-rec13rVhKtJcuq92k",
       "title": "US Director, AI Economic Preparedness",
@@ -94,6 +214,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recmdrk0ZYYgKAeBH",
+      "title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA; New York, NY, USA; Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll own OpenAI's risk portfolio for unexpected model behavior and potential misalignment.\n* Build and maintain a company-wide view of the most consequential risks from model behavior.\n* Review findings from investigations, evaluations, red teaming and user reports to spot signs of misalignment.\n* Produce decision-ready assessments with clear confidence levels and prioritized recommendations.\n* Surface risks ",
+      "url": "https://openai.com/careers/strategic-intelligence-analyst-model-behavior-and-alignment-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-rec6xgVI7DzokMGVJ",
       "title": "Alignment Scientist / Engineer",
       "organisation": "AE Studio",
@@ -164,6 +299,21 @@
       "availableFrom": null,
       "detail": "* In this role, you'll build AI-assisted tools that map Europe's research capabilities in secure and trustworthy AI.\n* Build data pipelines from open sources such as OpenAlex, CORDIS and DBLP, and release the tools as open software.\n* Develop and validate retrieval components for entity resolution, topic assignment and institutional profiling.\n* Analyze coverage, gaps and collaboration networks, and publish annual landscape re",
       "url": "https://ellis.eu/research/jobs/2027-02-28-postdoctoral-researcher-in-ai-based-research-landscape-mapping",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-rec4ba7GRnNlCeMil",
+      "title": "Quantitative Intelligence Analyst, Agentic Risks",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA; New York, NY, USA; Seattle metro area, USA; Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead quantitative assessments and experiments on agentic risks such as misalignment, adversarial misuse and multi-agent systems.\n* Assess the severity, trends and potential impact of emerging misalignment risks.\n* Translate complex safety questions into testable hypotheses and threat models.\n* Analyze agent behavior across cases to support investigations and identify recurring failures.\n* Evaluate the ac",
+      "url": "https://openai.com/careers/quantitative-intelligence-analyst-agentic-risks-san-francisco/",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
       "status": "Check source"
@@ -361,6 +511,21 @@
       "url": "https://securityandtechnology.org/careers/research-engineer-ai-platform",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recwZTSvsZyWQJP6L",
+      "title": "Researcher, Safety Training Evals",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead safety evaluations for OpenAI's frontier models, measuring how well safety post-training works.\n* Own the safety evaluations roadmap and design out-of-distribution evals for chat safety and frontier-risk domains.\n* Build test sets and grading methods that capture long-horizon failures, using stress testing and automated red teaming.\n* Track model behavior through training and investigate regressions",
+      "url": "https://openai.com/careers/researcher-safety-training-evals-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -709,21 +874,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rec0CoTtS8SeG4der",
-      "title": "Senior Executive Assistant, Operations",
-      "organisation": "Model Evaluation and Threat Research",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll provide executive support to METR's leadership team, serving as a force multiplier for the President and CTO.\n* Manage calendars, prioritize tasks and deadlines while maintaining awareness of organizational priorities.\n* Facilitate communication by triaging meeting requests and acting as the central contact point for assigned leaders.\n* Coordinate meetings, travel arrangements, and handle personal calend",
-      "url": "https://jobs.lever.co/metr/0d183dce-e9f8-4b0e-8fa5-7218ce6c970e",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-rec3AqccB3CfGCkzq",
       "title": "Research Scientist, Applied White-Box Methods",
       "organisation": "FAR AI",
@@ -979,21 +1129,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-reckTSmDpbZyhKNYh",
-      "title": "Head of Development",
-      "organisation": "Model Evaluation and Threat Research",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll scale METR's fundraising to meet growing demand while maintaining independence from AI companies.\n* Plan fundraising strategy and ensure budgets align with spending.\n* Identify major potential funders and secure introductions to them.\n* Collaborate with funders to explain METR's work and explore funding support.\n* Track funder relationships and direct staff to execute next steps.",
-      "url": "https://jobs.lever.co/metr/a25c768b-bd47-4035-9320-59f164f2338a",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recFQCJLQdGZE35dU",
       "title": "Senior GenAI Safety Researcher, Frontier Risk",
       "organisation": "Alice",
@@ -1066,6 +1201,21 @@
       "url": "https://jobs.ashbyhq.com/pivotal/397e241e-757c-4525-bb73-be4f02e9e5bf",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-reciAR0jtW5JgzPrB",
+      "title": "Protection Scientist Engineer, Integrity",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design and maintain defence systems against usage harms on OpenAI's platforms, focusing on sextortion, trafficking, national security and jailbreaks.\n* Build production detection systems using SQL, Python and machine learning to identify harmful behaviour patterns.\n* Define and drive protection strategy for harm areas by translating risks into priorities and roadmaps.\n* Lead cross-functional execution by",
+      "url": "https://openai.com/careers/protection-scientist-engineer-integrity-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -1251,7 +1401,7 @@
     {
       "id": "jobs-recWYamkwm6MKNrhY",
       "title": "Recruiter",
-      "organisation": "Model Evaluation and Threat Research",
+      "organisation": "METR",
       "category": "Jobs",
       "location": "San Francisco Bay Area, USA",
       "deadline": null,
@@ -1309,6 +1459,51 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recxtsrTLcSJUgeR6",
+      "title": "Researcher, Cyber Safety Training",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll work on large training runs teaching models to help legitimate cybersecurity work while preventing misuse.\n* Design complex and realistic cyber safety evaluations capturing when models help versus harm.\n* Research post-training techniques that robustly improve frontier model cyber safety.\n* Collaborate with security researchers to identify how context shapes appropriate model responses.\n* Coordinate with",
+      "url": "https://openai.com/careers/researcher-cyber-safety-training-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-rec1jeVkbO0AKxaFi",
+      "title": "Model Policy Manager, Emerging AI Misuse",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll develop threat models for AI misuse and define model behavior policies and safeguards.\n* Build threat models as capabilities evolve, assessing how people could misuse AI and what barriers change.\n* Determine when models should help, limit, or refuse in dual-use situations with legitimate and harmful uses.\n* Develop evaluation scenarios, grading guidance, and training examples; analyze outputs to identify",
+      "url": "https://openai.com/careers/model-policy-manager-emerging-ai-misuse-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recEEo9AjTL2At68v",
+      "title": "Research Program Manager, Frontier Assurance",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll build programs bringing independent expertise into frontier AI safety decisions and explain findings to stakeholders.\n* [Help define, drive and operationalize issues](https://x.com/CedricWhitney/status/2123507295556649115) like embedded evaluators, misalignment incidents and reporting, government testing and frameworks, and how these things interact with policy initiatives. \n* Design and run third-party ",
+      "url": "https://openai.com/careers/research-program-manager-frontier-assurance-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recKmX52nfd1zjLmZ",
       "title": "Senior Machine Learning Engineer, Secure AI Lab",
       "organisation": "Carnegie Mellon University, Software Engineering Institute",
@@ -1336,6 +1531,21 @@
       "url": "https://jobs.ashbyhq.com/aiuc/a1a845f7-d7b6-4de4-ba40-928d33f2338b",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recoy0MP02irO4eKO",
+      "title": "Product Manager, Frontier Risks Safety",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll own product strategy and delivery for safeguards that mitigate frontier AI risks, including biological and cyber risks.\n* Set the roadmap for mitigations based on risk, evidence and technical feasibility.\n* Translate threat models and evaluation findings into clear product requirements with research, engineering and policy teams.\n* Own risk assessments and safeguard plans for model launches in your area.",
+      "url": "https://openai.com/careers/product-manager-frontier-risks-safety-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -1576,6 +1786,21 @@
       "url": "https://safeainetherlands.org/open-positions",
       "source": "AISafety.com",
       "experience": "Entry-level, Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recZpq4I9F9nknP2I",
+      "title": "Researcher, Frontier Robustness",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll develop and test new methods to keep frontier AI models contained, observable and under human control.\n* Run experiments with frontier models to find failure modes in sandboxes, research infrastructure and connected services.\n* Develop threat models and adversarial tests for sandbox escapes, unauthorized agent communication and data access.\n* Prototype defenses that strengthen isolation, and red-team mon",
+      "url": "https://openai.com/careers/researcher-frontier-robustness-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -2299,6 +2524,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recoA81wGJV7pShyD",
+      "title": "Research Program Manager, Safety Systems",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead programs that develop AI safeguards and assess risks from frontier capabilities, launches, and trusted-access programs.\n* Partner with research and engineering leads to shape safety roadmaps, milestones, and success criteria.\n* Coordinate capability evaluations, alignment and control assessments, and adversarial testing.\n* Triage safeguard gaps and jailbreaks, tracking remediation and turning recurr",
+      "url": "https://openai.com/careers/research-program-manager-safety-systems-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recGIRNa5mzbC05uT",
       "title": "Operations Generalist, London",
       "organisation": "MATS Research",
@@ -2614,6 +2854,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recbuaIBzDnEmG0wz",
+      "title": "Researcher, Misalignment Monitoring Lead",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead technical work on misalignment monitoring, developing methods to evaluate monitor effectiveness and detect model issues.\n* Design and execute rigorous evaluations that measure effectiveness, identify failure modes, and assess monitoring reliability.\n* Develop stress-testing and red-teaming methods to expose monitor weaknesses and behaviors that evade detection.\n* Investigate false positives and miss",
+      "url": "https://openai.com/careers/researcher-misalignment-monitoring-lead-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-rec5To3sOobdwxdkp",
       "title": "Senior / Principal Computational Biologist, AI Safety",
       "organisation": "Lila Sciences",
@@ -2671,6 +2926,36 @@
       "url": "https://docs.google.com/document/d/1B9XYzzLA6V8Al4Pt-o5sp_qu9bw2MrdwMSzfBnuKiw0/edit?tab=t.0#heading=h.lix0h4g0pvdw",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-rec0FXBpiCnUfiIZf",
+      "title": "Researcher, Agent Safety, Training and Evaluations",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll train and evaluate frontier models to reduce harmful or misaligned agent actions while ensuring they remain aligned with user intent.\n* Mine real incidents to build scalable measurement systems that turn failures into safety signals.\n* Execute independent research through ambiguity while forming and testing safety hypotheses.\n* Collaborate with post-training, capabilities, and oversight teams to ship res",
+      "url": "https://openai.com/careers/researcher-agent-safety-training-and-evaluations-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recdFN6GbeqAFzn2I",
+      "title": "Red Team, Cyber",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA; Washington, DC metro area, USA; Seattle metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll evaluate AI model cyber capabilities and safeguards to identify vulnerabilities that real-world attackers could exploit.\n* Design and run rigorous evaluations of model behavior against cyberattacks, jailbreaking, and adversarial techniques.\n* Conduct hands-on testing using security tools and model harnesses to assess practical attacker capabilities.\n* Build automated testing infrastructure to measure cyb",
+      "url": "https://openai.com/careers/red-team-cyber-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
       "status": "Check source"
     },
     {
@@ -2773,7 +3058,7 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "* In this role, you'll oversee operations for an AI research non-profit, managing finances, HR, systems administration, and external partnerships.\n* Handle day-to-day budgeting, expenses, vendors, and cloud service tracking.\n* Automate reporting with AI agents and scripts for spend tracking, usage, and access reviews.\n* Administer systems and security across Google Workspace, GitHub, devices, and SaaS platforms.\n* Manage partn",
-      "url": "https://meridianlabs.ai/careers/technical-operations-manager",
+      "url": "https://meridianlabs.ai/careers/operations",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
       "status": "Check source"
@@ -2796,7 +3081,7 @@
     {
       "id": "jobs-recTzoZoGtNr9sLB4",
       "title": "Member of Policy Staff, Government Affairs",
-      "organisation": "Model Evaluation and Threat Research",
+      "organisation": "METR",
       "category": "Jobs",
       "location": "Washington, DC metro area, USA",
       "deadline": null,
@@ -2899,21 +3184,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rec04YJizBJsGdxBL",
-      "title": "Head of People",
-      "organisation": "Model Evaluation and Threat Research",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead HR strategy, managing compensation, benefits, performance, compliance, and staff experience.\n* Lead culture strategy and organize team retreats aligned with organizational goals and talent retention.\n* Build HR infrastructure including HRIS management, payroll, benefits administration, and employment law compliance.\n* Design fair compensation philosophy, promotion frameworks, and performance review ",
-      "url": "https://jobs.lever.co/metr/b13ea10e-b4f7-4429-b7fe-71970597d1cd",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recaStK37sQuX3MHF",
       "title": "Technical Program Manager, Embedded Evaluations and Investigations",
       "organisation": "Transluce",
@@ -2956,21 +3226,6 @@
       "url": "https://generality.org/careers/applied-research-scientist/",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recuQPySKwQBmGU1g",
-      "title": "Member of Technical Staff, Automated Biology and Biosecurity Evals",
-      "organisation": "Robocurve",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you will design AI safety evaluations for frontier models in automated biology labs.\n* Measure AI uplift on biological capabilities relevant to engineered-pandemic risk.\n* Test whether safeguards prevent AI agents from enabling biological misuse.\n* Run evaluations of frontier AI models on laboratory robots.\n* Work with lab automation.",
-      "url": "https://robocurve.org/careers/mts-biosecurity-evals/",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -3409,6 +3664,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recedV6JM6OikNs5T",
+      "title": "Researcher, Agent Safety, Oversight and System Mitigations",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll develop oversight mechanisms that enable AI agents to operate safely and autonomously in real environments.\n* Design and evaluate system-level controls for agent actions, including agent-based review and process isolation boundaries.\n* Red-team agentic systems to measure whether controls prevent data exfiltration, unsafe tool use, and harmful outcomes.\n* Productionize AI safety controls by collaborating ",
+      "url": "https://openai.com/careers/researcher-agent-safety-oversight-and-system-mitigations-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recuYWbbAzhRPJTLu",
       "title": "AI Research Scientist, Safety",
       "organisation": "Bosch",
@@ -3421,6 +3691,21 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148861239-ai-research-scientist-safety?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recwEeuNa9HUAr7Mu",
+      "title": "Model Policy Manager, Agentic Safety",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll shape how OpenAI understands and addresses real-world risks from model misalignment as models become more autonomous.\n* Investigate how misaligned behavior emerges and translate findings into policy frameworks, evaluations, and safeguards.\n* Develop threat models and empirical frameworks to understand harmful outcomes from model misalignment.\n* Build monitoring approaches that detect regressions and emer",
+      "url": "https://openai.com/careers/model-policy-manager-agentic-safety-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -3604,21 +3889,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rec8nRW5pcXysjU0Y",
-      "title": "Data Centre Security Architect",
-      "organisation": "Lucid Computing",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA; London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll design physical and operational security for AI compute verification testbeds resistant to sophisticated attacks.\n* Develop original security designs for installation security, hardware detection, and insider-threat mitigation.\n* Implement security protocols on GPU clusters, overseeing secure installation of verification devices.\n* Produce threat models and documentation for public release to inform gove",
-      "url": "https://jobs.ashbyhq.com/lucidcomputing/ea0aff04-aa5d-4f5a-8dff-32eef7f09a98",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-rec09CaSkx78h5K5d",
       "title": "Program Manager / Senior Program Manager, Mentor Selection",
       "organisation": "MATS Research",
@@ -3659,6 +3929,21 @@
       "availableFrom": null,
       "detail": "* In this role, you'll design, launch, and lead Kairos Labs, an incubator helping founders establish new AI safety organizations.\n* Design the program structure, deciding which organizations to accept, their duration, and support provided.\n* Build the application process, recruit the first cohort, and establish program operations.\n* Advise incubated founders on strategy, fundraising, hiring, and operational needs.\n* Own the pr",
       "url": "https://kairos-project.org/careers/head-of-kairos-labs",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recD2VQSZMNwb4b9q",
+      "title": "Cyber Operations Lead, Critical Harm Operations",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead Cyber Operations, building systems for severe user-safety risks.\n* Translate organizational priorities into operating models, SOPs, escalation paths, and quality goals.\n* Serve as senior cybersecurity expert for complex, high-risk decisions across ChatGPT and emerging products.\n* Build and scale reviewer capability through certification, coaching, and calibration.\n* Own operational health including ",
+      "url": "https://openai.com/careers/cyber-operations-lead-critical-harm-operations-san-francisco/",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
       "status": "Check source"
@@ -3736,6 +4021,51 @@
       "url": "https://kairos-project.org/careers/head-of-groups",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-reck4G6IoRCVCdqmd",
+      "title": "Researcher, Alignment Interpretability",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll develop and conduct research on mechanistic interpretability to understand deep networks and support AI alignment.\n* Publish research on techniques for understanding and engineering interpretable model representations.\n* Engineer infrastructure for studying model internals at scale.\n* Collaborate across teams on AI safety and alignment projects.\n* Guide research directions toward demonstrable usefulness ",
+      "url": "https://openai.com/careers/researcher-alignment-interpretability-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-reczFJTEswCCVJfyU",
+      "title": "User Safety and Risk Operations Analyst, Global Response, Weekend Shift",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll manage high-priority safety escalations and user risk cases as part of OpenAI's global 24/7 safety operations team.\n* Handle and resolve urgent cases across harm and risk areas while maintaining compliance with policy and legal requirements.\n* Operate across multiple systems and tools to triage reports, investigate escalations, and manage incident resolution.\n* Identify process improvements and automatio",
+      "url": "https://openai.com/careers/user-safety-and-risk-operations-analyst-global-response-(weekend-shift)-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recFFAF6rjSLkXDEX",
+      "title": "Research Scientist, Control",
+      "organisation": "Apollo Research",
+      "category": "Jobs",
+      "location": "London, UK; San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design and implement control protocols to monitor coding agents and test their effectiveness in reducing AI risks in production.\n* Design and conduct experiments to evaluate monitor effectiveness across different failure modes and agent behaviors.\n* Build and maintain evaluation frameworks and high-quality datasets to measure monitoring capabilities.\n* Fine-tune open-source models to create efficient mon",
+      "url": "https://jobs.lever.co/apolloresearch/24d016aa-5a19-4976-8936-af2fbf748000",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -3906,7 +4236,7 @@
     {
       "id": "jobs-recdXFPgJRu3WmOIH",
       "title": "Member of Technical Staff, Embedded Assessments",
-      "organisation": "Model Evaluation and Threat Research",
+      "organisation": "METR",
       "category": "Jobs",
       "location": "San Francisco Bay Area, USA",
       "deadline": null,
@@ -4279,21 +4609,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recrtWmU7XJrRj8Gh",
-      "title": "Expression of Interest, Special Projects Associate",
-      "organisation": "Epoch AI",
-      "category": "Jobs",
-      "location": "Remote (Global)",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll provide operations support for research teams, handling complex logistics to ensure new projects launch and run smoothly.\n* Coordinate with external experts and contractors to meet quality standards and enhance their working experience.\n* Support data projects by securing and licensing data, ensuring compliance and proper resource management.\n* Organize events such as symposiums bringing together field e",
-      "url": "https://jobs.lever.co/epoch-ai/72778f6d-e7f9-4c01-a5c2-220eb3530a8e",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recuizH6ZLwopUnuv",
       "title": "Executive Admin",
       "organisation": "SL5 Task Force",
@@ -4384,6 +4699,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recEGfKmSMFuC0bRi",
+      "title": "Researcher, Recursive Self-Improvement Safety",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll prepare for future AI safety risks by developing mitigations for loss-of-control and recursive self-improvement scenarios.\n* Translate open-ended safety objectives into concrete technical directions and research priorities.\n* Execute quickly by building and iterating on safety intervention prototypes.\n* Design experiments and evaluations to understand model misalignment and safety capability gaps.\n* Esta",
+      "url": "https://openai.com/careers/researcher-recursive-self-improvement-safety-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recWOp1m9taBkLy8b",
       "title": "Team Member, AIUC-1 Standard",
       "organisation": "Artificial Intelligence Underwriting Company",
@@ -4439,6 +4769,21 @@
       "availableFrom": null,
       "detail": "* In this role, you'll design, ship, and maintain open-source tooling that automates AI safety research infrastructure.\n* Embed with researchers to understand workflow bottlenecks and shape the product roadmap through user feedback.\n* Help establish the technical direction, engineering culture, and hiring standards as a founding team member.\n* Own projects end-to-end from user research through design, implementation, and maint",
       "url": "https://neolithic.org/careers/#role",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recBgTAGVSQqCtzzL",
+      "title": "Researcher, Alignment Chain of Thought Monitorability",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design and run empirical studies to understand chain-of-thought monitorability in frontier models and support scalable oversight.\n* Build evaluations that measure whether monitors can reliably predict model behavior and detect misbehavior.\n* Investigate how training interventions affect monitorability and reasoning legibility.\n* Translate research findings into practical monitoring approaches that inform",
+      "url": "https://openai.com/careers/researcher-alignment-cot-monitorability-san-francisco/",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
       "status": "Check source"
@@ -5284,6 +5629,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-rec3Y6mbxnyHDYxmv",
+      "title": "Systems Software Engineer, Security, First Party Hardware",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll own the end-to-end security foundation for first-party AI hardware systems from design to production.\n* Design secure boot, measured boot, roots of trust, and anti-rollback strategies across devices.\n* Own device identity, provisioning, enrollment, attestation, and key-management requirements across manufacturing and deployment.\n* Harden management interfaces and operational access paths across BMCs, hos",
+      "url": "https://openai.com/careers/systems-software-engineer-security-first-party-hardware-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recsjq3gUi8HBK3Jr",
       "title": "Facilities Coordinator / Facilities Specialist",
       "organisation": "Constellation",
@@ -5674,6 +6034,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recd4XpZeyoIum8Ty",
+      "title": "Principal Software Engineer, Infrastructure Security",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA; New York, NY, USA; Stockholm, Sweden; Remote (USA)",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll own architecture and execution of critical security services protecting OpenAI's infrastructure and models.\n* Design planet-scale security systems balancing security, reliability, and latency across cloud and on-premise environments.\n* Lead cross-functional launches with infrastructure teams to shape interfaces and drive safe fleet rollouts.\n* Develop automation and detection tooling using frontier model",
+      "url": "https://openai.com/careers/principal-software-engineer-infrastructure-security-us-remote/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recdtwM8ROZETpUKn",
       "title": "Operations Coordinator",
       "organisation": "Constellation",
@@ -5899,6 +6274,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recJ04CChUQK1XpVU",
+      "title": "Data Scientist, Preparedness",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll build and improve mitigation systems that prevent extreme harms from AI systems.\n* Evaluate classifiers and detection pipelines across domains like biosecurity and cybersecurity.\n* Diagnose false positives and false negatives through error analysis and root cause investigation.\n* Build monitoring frameworks to track mitigation effectiveness and identify over-blocking and under-blocking trends.\n* Communic",
+      "url": "https://openai.com/careers/data-scientist-preparedness-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recXupPwyBCr3GrSn",
       "title": "Chief of Staff to the Chief Executive Officer",
       "organisation": "General-Purpose AI Policy Lab",
@@ -5909,6 +6299,21 @@
       "availableFrom": null,
       "detail": "* In this role, you'll free up the CEO's bandwidth by managing operations, communications and strategic projects whilst autonomously solving problems.\n* Manage the CEO's agenda strategically, filter communications, and coordinate high-level logistics to maximise impact.\n* Draft communications, facilitate meetings, and ensure decisions translate into coordinated action across the team.\n* Track budgets, manage confidential docum",
       "url": "https://docs.google.com/document/d/1oXWkoQEL9_jE2rCJ0IDV8871dP0M0sXg-jlNVdV0EJw/edit?tab=t.0#heading=h.q8n18m4w7f2n",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recOAVSyOgCw7oZNL",
+      "title": "Researcher, Frontier Cybersecurity Risks",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design and implement mitigation systems to reduce severe cyber misuse as AI models become more capable.\n* Integrate safeguards across products with engineering teams ensuring protections are consistent, low-latency, and scalable.\n* Evaluate technical trade-offs in cybersecurity risk including coverage, latency, model utility, and user privacy.\n* Collaborate with threat modeling partners to align mitigati",
+      "url": "https://openai.com/careers/researcher-frontier-cybersecurity-risks-san-francisco/",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
       "status": "Check source"
@@ -6109,6 +6514,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recIwrHH6keA1ZuVx",
+      "title": "Researcher, Safety Oversight",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll conduct research to maintain effective oversight of frontier AI models and develop methods to identify and mitigate misuse and misalignment.\n* Develop and refine AI monitor models to detect and prevent harmful patterns in AI systems.\n* Set research directions and strategies to improve AI safety, alignment, and robustness.\n* Design red-teaming pipelines to test the robustness of safety systems and identif",
+      "url": "https://openai.com/careers/researcher-safety-oversight-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recQXa2gZ47ah1NZa",
       "title": "AI Engineer",
       "organisation": "Armilla",
@@ -6151,6 +6571,21 @@
       "url": "https://bluedot.org/join-us/facilitate",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recEyOoj1SPFydBFx",
+      "title": "Researcher, Alignment",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design and implement solutions to ensure AI systems follow human intent, even in complex scenarios.\n* Develop alignment capabilities for subjective, context-dependent challenges.\n* Design evaluations to measure AI risks and alignment with human values.\n* Build tools to study model robustness and how alignment scales with increased capabilities.\n* Create human-AI interaction methods that improve how peopl",
+      "url": "https://openai.com/careers/researcher-alignment-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -6349,6 +6784,36 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recm53GrhxhwmnWgN",
+      "title": "Software Engineer, Infrastructure Security",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA; Remote (USA); Seattle metro area, USA; New York, NY, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design and build critical security services that form the backbone of OpenAI's supercomputing environment.\n* Architect production-grade security services providing strong guarantees across hardware, operating systems, and networks.\n* Partner with engineers to embed security into high-performance compute clusters.\n* Develop automation and detection tooling to identify and mitigate risks in cloud and on-pr",
+      "url": "https://openai.com/careers/software-engineer-infrastructure-security-us-remote/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recFokw9tSVR39jtk",
+      "title": "Security Engineer, Infrastructure Security",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA; Remote (USA); Seattle metro area, USA; New York, NY, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design and build security controls across diverse infrastructure layers to defend against sophisticated adversaries and insider threats.\n* Collaborate with engineering teams to deploy security enhancements across broad-scale infrastructure.\n* Tackle high-impact projects like checkpoint encryption, network isolation, and secret management for AI workloads.\n* Secure cloud platforms, on-prem deployments, an",
+      "url": "https://openai.com/careers/security-engineer-infrastructure-security-us-remote/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-rec2qEx5HRZ2d7BKZ",
       "title": "Senior Programs and Strategy Manager",
       "organisation": "FAR AI",
@@ -6359,6 +6824,21 @@
       "availableFrom": null,
       "detail": "* In this role, you'll shape FAR.AI's flagship AI safety events by developing content strategy and curating impactful agendas.\n* Identify and pitch new event ideas that catalyze progress in AI safety research and field development.\n* Design comprehensive event agendas, select speakers, and manage high-level stakeholders across the AI safety ecosystem.\n* Manage speaker content and agenda flow during events, making real-time adj",
       "url": "https://jobs.ashbyhq.com/far.ai/50a65dc0-eaa2-4a33-856f-316cf7fe4fb6?embed=js",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recs2x9fhsW830gzz",
+      "title": "Security Engineer, Agent Security",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll architect security controls and frameworks for OpenAI's cutting-edge agentic AI systems.\n* Design and implement identity, network, and runtime-level defenses that integrate with Agent Infrastructure.\n* Build production-grade security tooling to harden safety monitoring pipelines for agent executions at scale.\n* Collaborate cross-functionally with infrastructure, product, research, and safety teams to bal",
+      "url": "https://openai.com/careers/security-engineer-agent-security-san-francisco/",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
       "status": "Check source"
@@ -6679,6 +7159,36 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recS8L0or0bnGCgRl",
+      "title": "Security Engineer, Application Security, Seattle",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "Seattle metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "- In this role, you will be responsible for identifying and mitigating security vulnerabilities within software applications.\n- Perform regular security assessments, code reviews, and penetration testing to identify vulnerabilities in applications and software.\n- Design, develop, and implement security tools, frameworks, and methodologies to protect applications against security threats.\n- Work closely with development teams t",
+      "url": "https://openai.com/careers/security-engineer-application-security-seattle/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-rec6st5OhjUfesXKB",
+      "title": "Security Engineer, Application Security, San Francisco",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "- In this role, you will be responsible for identifying and mitigating security vulnerabilities within software applications through building security tools, code reviews, penetration testing, and security assessments.\n-  Perform regular security assessments, code reviews, and penetration testing to identify vulnerabilities in applications and software.\n-  Design, develop, and implement security tools, frameworks, and methodol",
+      "url": "https://openai.com/careers/security-engineer-application-security-san-francisco/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recUFKOwp2ASFvHJg",
       "title": "Expression of Interest, Founder of AI Safety Group",
       "organisation": "European Network For AI Safety",
@@ -6814,6 +7324,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recrruUWGXQz7dwAM",
+      "title": "Security Engineer, Application Security",
+      "organisation": "Open AI",
+      "category": "Jobs",
+      "location": "New York, NY, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "- In this role, you will identify and mitigate security vulnerabilities within software applications through building security tools, code reviews, penetration testing, and security assessments.\n- Perform regular security assessments, code reviews, and penetration testing to identify vulnerabilities in applications and software.\n- Design, develop, and implement security tools, frameworks, and methodologies to protect applicati",
+      "url": "https://openai.com/careers/security-engineer-application-security-new-york-city/",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recUWguwBtj2frMar",
       "title": "Contractor, AI Innovation Lab",
       "organisation": "US Government, National Institute of Standards and Technology",
@@ -6921,7 +7446,7 @@
     {
       "id": "jobs-recDsvxCJnXLQ5CaE",
       "title": "General Expression of Interest",
-      "organisation": "Model Evaluation and Threat Research",
+      "organisation": "METR",
       "category": "Jobs",
       "location": "Remote (Global); San Francisco Bay Area, USA",
       "deadline": null,
@@ -8104,36 +8629,6 @@
       "status": "Check source"
     },
     {
-      "id": "events-recFm2akclAfJNHLA",
-      "title": "Sacramento Rally: Ban RSI",
-      "organisation": "Ban RSI",
-      "category": "Events",
-      "location": "Sacramento, USA",
-      "deadline": "2026-12-07",
-      "startDate": "2026-12-07",
-      "availableFrom": null,
-      "detail": "Rally calling for California legislation that lets the state government pace AI development, with built-in auditing that tells the government how much risk AI companies are imposing.",
-      "url": "https://banrsi.ai/sacramento/",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "events-recZOYNqE58s0lyL8",
-      "title": "AI Alignment Hackathon in Brazil",
-      "organisation": "AI Alignment Foundation (AIAF)",
-      "category": "Events",
-      "location": "Florianópolis, Brazil",
-      "deadline": "2026-12-07",
-      "startDate": "2026-12-07",
-      "availableFrom": null,
-      "detail": "Build experiments on keeping self-improving AI aligned. Tracks include swarms and multi-agent systems, evals for recursive self-improvement, model psychology and personas, alignment invariants, and neglected approaches.",
-      "url": "https://aialignmentfoundation.org/hackathons/brazil-alignment-2026",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
       "id": "events-rec54DDqW98zk4PrZ",
       "title": "AI Compute Verification – Talk with the Singapore AI Safety Hub",
       "organisation": "Munich AI Safety Student Initiative (MAISSI)",
@@ -8159,21 +8654,6 @@
       "availableFrom": null,
       "detail": "Brings together researchers, students, founders, and grantmakers for a casual evening to catch up, share ideas, and meet people working across AI safety.",
       "url": "https://luma.com/6r1pshdl",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "events-recllHtS686OsFktF",
-      "title": "Compute Verification: Café & Coworking Meetup",
-      "organisation": "Sydney AI Safety Space",
-      "category": "Events",
-      "location": "Sydney, Australia",
-      "deadline": "2026-12-08",
-      "startDate": "2026-12-08",
-      "availableFrom": null,
-      "detail": "Informal discussion for people interested in working on compute verification, with possible coworking. Attendees meet others working on it, exchange ideas, and workshop things.",
-      "url": "https://luma.com/7m9ra89t",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -8309,21 +8789,6 @@
       "availableFrom": null,
       "detail": "Teams build tools that tell whether a human, or nobody, is steering an AI agent behind an incident. Tracks cover attribution classifiers, agent setups that evade attribution, and finding rogue agents in the wild.",
       "url": "https://apartresearch.com/sprints/agent-attribution-2026",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "events-recrsh0zPznUuxFEc",
-      "title": "EA Summit: Boston 2026",
-      "organisation": "Centre for Effective Altruism (CEA)",
-      "category": "Events",
-      "location": "Boston, USA",
-      "deadline": "2026-12-07",
-      "startDate": "2026-12-12",
-      "availableFrom": null,
-      "detail": "Gathers experienced professionals using evidence and reason to decide where their skills can do the most good – including in AI safety. Includes talks, skill-building workshops, and meetups.",
-      "url": "https://www.effectivealtruism.org/ea-global/events/ea-summit-boston-2026",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
