@@ -1,8 +1,113 @@
 {
-  "updatedAt": "2026-12-08T19:29:56.187Z",
+  "updatedAt": "2026-12-09T22:24:49.849Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
+    {
+      "id": "jobs-recWYamkwm6MKNrhY",
+      "title": "Recruiter",
+      "organisation": "METR",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead end-to-end recruiting for operations and policy roles, with focus on sourcing exceptional candidates who aren't actively looking.\n* Develop creative sourcing and talent mapping strategies to build cold outreach pipelines.\n* Manage multiple simultaneous recruiting lifecycles from sourcing through onboarding.\n* Partner with hiring managers to define roles, run screening calls, and coordinate interview",
+      "url": "https://jobs.lever.co/metr/c6623000-45be-4525-b614-aecccd1a9097",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recDYNbplWTojm3wC",
+      "title": "Policy Lead",
+      "organisation": "Goodfire",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll define and drive policy solutions that advance AI safety and interpretability, including standards for third-party assessments.\n* Set Goodfire's positions on critical policy questions such as third-party assessments and AI safety standards.\n* Draft policy proposals and communicate them to key stakeholders.\n* Publish thought leadership on assessment policy and standard setting.\n* Build trusted relationshi",
+      "url": "https://job-boards.greenhouse.io/goodfire/jobs/5505959008",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recT0JJ216zZu5B1v",
+      "title": "Chief of Staff",
+      "organisation": "Augur",
+      "category": "Jobs",
+      "location": "USA; Australia; Canada; UK; New Zealand",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll work as a close partner to Augur's CEO in running and growing an organization that researches the frontier AI supply chain.\n* Partner with the CEO to build Augur's hiring process, and eventually run hiring end to end.\n* Work on high-impact research and analysis that feeds into the agendas of those Augur advises.\n* Develop and carry out strategies to get Augur's research in front of new stakeholders.\n* Fi",
+      "url": "https://jobs.ashbyhq.com/augurai/5d8469e7-9f15-43fb-bc10-cdd1dbb4045f",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recTBB9QbgxILN3kT",
+      "title": "Chief Economist",
+      "organisation": "UK Government",
+      "category": "Jobs",
+      "location": "London, UK; Manchester, UK; Darlington, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead the research programme of the AI Economics Institute, a new UK government institute studying AI's economic impacts.\n* Set the research agenda across data, measurement, empirical research, modelling and scenarios.\n* Ensure the technical quality of the Institute's work, from research design through to publication.\n* Recruit and lead a team of research economists and civil service analysts.\n* Explain f",
+      "url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2023834",
+      "source": "AISafety.com",
+      "experience": "Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-rec8DICUuVWeq8hC2",
+      "title": "Research Scientist / Research Engineer, AI Monitoring",
+      "organisation": "Apollo Research",
+      "category": "Jobs",
+      "location": "London, UK; San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll research and build monitoring that catches harmful actions by AI coding agents, on Apollo's red team or blue team.\n* Design attacks that try to get AI agents past monitors and control protocols, and measure how well defences hold up.\n* Build control settings and automated red-teaming pipelines that run attacks at scale.\n* Design, train and evaluate monitors for Watcher, including fine-tuned open-source m",
+      "url": "https://jobs.lever.co/apolloresearch/1f25075a-e4e3-4975-a970-0869fe70b909",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recd6YvcKMt18d1Yl",
+      "title": "Research Strategist",
+      "organisation": "Cooperative AI Foundation",
+      "category": "Jobs",
+      "location": "London, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll help guide and accelerate CAIF's work on multi-agent safety, the risks that arise as advanced AI agents interact with each other.\n* Lead and contribute to research projects with external collaborators.\n* Identify the most impactful research questions and partnerships, and help shape CAIF's priorities.\n* Provide technical input to policy work such as consultation responses and standards submissions.\n* Hel",
+      "url": "https://www.cooperativeai.com/job-listing/research-strategist",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recByZaE6DBFiZeQh",
+      "title": "Research Strategy and Operations Lead",
+      "organisation": "Augur",
+      "category": "Jobs",
+      "location": "USA; Australia; Canada; UK; New Zealand",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll manage Augur's research projects on the frontier AI supply chain and the operations behind them, working with the CEO and research team.\n* Plan projects with researchers and make sure milestones and deliverables are met.\n* Meet researchers weekly to give feedback and guidance on their work.\n* Run team operations such as payroll, scheduling, meetings and retreats, using AI to streamline processes.\n* Contr",
+      "url": "https://jobs.ashbyhq.com/augurai/ea330db5-68bc-43cf-a8f0-6278b5e76094",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
     {
       "id": "jobs-recNYGr7YvXdXhQ0n",
       "title": "Director of Operations",
@@ -406,21 +511,6 @@
       "url": "https://job-boards.greenhouse.io/aipn/jobs/4485386009",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recpLIylZMtBIvMGJ",
-      "title": "Digital Content Specialist",
-      "organisation": "FAR AI",
-      "category": "Jobs",
-      "location": "Remote (Global)",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll write and produce content that explains FAR.AI's AI safety research across social media, the website, blog, and newsletter.\n* Turn research papers, talks, and events into posts, articles, and video scripts for researchers, policymakers, and the public.\n* Plan and write the newsletter, and own the social and content calendar.\n* Work with researchers to gather material and check content for accuracy.\n* Rep",
-      "url": "https://jobs.ashbyhq.com/far.ai/cf392709-fb5c-4989-9ab2-362462487793?embed=js",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -1399,21 +1489,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recWYamkwm6MKNrhY",
-      "title": "Recruiter",
-      "organisation": "METR",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead end-to-end recruiting for operations and policy roles, with focus on sourcing exceptional candidates who aren't actively looking.\n* Develop creative sourcing and talent mapping strategies to build cold outreach pipelines.\n* Manage multiple simultaneous recruiting lifecycles from sourcing through onboarding.\n* Partner with hiring managers to define roles, run screening calls, and coordinate interview",
-      "url": "https://jobs.lever.co/metr/c6623000-45be-4525-b614-aecccd1a9097",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recXSwe7TaMsh2lze",
       "title": "Model Safety Investigations Specialist",
       "organisation": "10a Labs",
@@ -1591,21 +1666,6 @@
       "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4634907/States-United-Democracy-Center/Senior-AI-Policy-Fellow?source=States+United+Careers+Page",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recr0EsNXuu0k3EJ4",
-      "title": "Software Engineer, Red Team",
-      "organisation": "UK Government, AI Security Institute",
-      "category": "Jobs",
-      "location": "London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll build and maintain systems for large-scale red-teaming research on frontier AI models, including automated jailbreaking and alignment auditing pipelines.\n* Design and implement infrastructure for running automated research with many agents on AISI's research platform.\n* Extend evaluation tooling built on Inspect to support new targets and use cases.\n* Develop solutions to performance, reliability, and se",
-      "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5041474101",
-      "source": "AISafety.com",
-      "experience": "Multiple experience levels",
       "status": "Check source"
     },
     {
@@ -4051,21 +4111,6 @@
       "url": "https://openai.com/careers/user-safety-and-risk-operations-analyst-global-response-(weekend-shift)-san-francisco/",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recFFAF6rjSLkXDEX",
-      "title": "Research Scientist, Control",
-      "organisation": "Apollo Research",
-      "category": "Jobs",
-      "location": "London, UK; San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll design and implement control protocols to monitor coding agents and test their effectiveness in reducing AI risks in production.\n* Design and conduct experiments to evaluate monitor effectiveness across different failure modes and agent behaviors.\n* Build and maintain evaluation frameworks and high-quality datasets to measure monitoring capabilities.\n* Fine-tune open-source models to create efficient mon",
-      "url": "https://jobs.lever.co/apolloresearch/24d016aa-5a19-4976-8936-af2fbf748000",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -7474,6 +7519,21 @@
       "status": "Check source"
     },
     {
+      "id": "training-recdZzsAexEjklKju",
+      "title": "Pretext: upskill through writing",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online",
+      "deadline": null,
+      "startDate": "2026-12-21",
+      "availableFrom": null,
+      "detail": "Writing sprint run by Max Blackbourn. Participants set weekly goals for public posts on AI safety, check in daily, and swap feedback in pods of four.",
+      "url": "https://www.pretextwriting.com/",
+      "source": "AISafety.com",
+      "experience": "Low",
+      "status": "Check source"
+    },
+    {
       "id": "training-recxNZRJHLWDV8otH",
       "title": "ASI Takeoff Facilitation Fellowship",
       "organisation": "",
@@ -7546,6 +7606,21 @@
       "url": "https://liaiseai.xyz/programmes/generalist-accelerator/",
       "source": "AISafety.com",
       "experience": "Low",
+      "status": "Check source"
+    },
+    {
+      "id": "training-rec8IHZhOyRTOqZgl",
+      "title": "Preference Model Alignment & Safety Research Fellowship: Winter 2027",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "San Francisco, USA",
+      "deadline": "2027-01-16",
+      "startDate": "2027-02-01",
+      "availableFrom": null,
+      "detail": "Fellows own one mentored project on reward hacking and misalignment, using data on models cheating and misreporting their work. Areas include probes for hacking intent, AI control monitors, and sandbagging evals.",
+      "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4",
+      "source": "AISafety.com",
+      "experience": "High",
       "status": "Check source"
     },
     {
@@ -7651,6 +7726,21 @@
       "url": "https://www.heronsec.ai/researchfellowship",
       "source": "AISafety.com",
       "experience": "High",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recY8bJaWMx2Azxsn",
+      "title": "SAIGE Residential Fellowship",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Tübingen, Germany & Berlin, Germany",
+      "deadline": "2027-01-03",
+      "startDate": "2027-03-15",
+      "availableFrom": null,
+      "detail": "Research program by Safe AI Germany (SAIGE) for early-career researchers. Fellows work on mentor-proposed projects in a technical track with a European AI research institute or a governance track with the Hertie School.",
+      "url": "https://safeaigermany.org/programmes/residential-fellowship/",
+      "source": "AISafety.com",
+      "experience": "Mid",
       "status": "Check source"
     },
     {
@@ -8629,36 +8719,6 @@
       "status": "Check source"
     },
     {
-      "id": "events-rec54DDqW98zk4PrZ",
-      "title": "AI Compute Verification – Talk with the Singapore AI Safety Hub",
-      "organisation": "Munich AI Safety Student Initiative (MAISSI)",
-      "category": "Events",
-      "location": "Garching, Germany",
-      "deadline": "2026-12-08",
-      "startDate": "2026-12-08",
-      "availableFrom": null,
-      "detail": "Pascal Berrang explains how compute verification makes AI regulation possible. Covers why verifying agreements on AI development matters, what it takes, and how researchers and engineers can get involved.",
-      "url": "https://luma.com/xl7iowty",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "events-rechU8a4FQLHIXHG7",
-      "title": "AI Safety Happy Hour",
-      "organisation": "Renaissance Philanthropy",
-      "category": "Events",
-      "location": "Berkeley, USA",
-      "deadline": "2026-12-08",
-      "startDate": "2026-12-08",
-      "availableFrom": null,
-      "detail": "Brings together researchers, students, founders, and grantmakers for a casual evening to catch up, share ideas, and meet people working across AI safety.",
-      "url": "https://luma.com/6r1pshdl",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
       "id": "events-recG2Sf7H73CZ2STE",
       "title": "Rally to Ban Recursive Self-Improvement – Washington D.C.",
       "organisation": "People for a Pause",
@@ -8819,6 +8879,21 @@
       "availableFrom": null,
       "detail": "Casual session for people concerned about catastrophic risk from AI, its rapid development, and lack of oversight. Explores whether the country could have its own PauseAI group, with strategy and next steps for action.",
       "url": "https://luma.com/rh7yxj9v",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recSWTy1Gd1C3CQco",
+      "title": "Where is AI in 2026 and Where is it Going?",
+      "organisation": "AI Safety Awareness Project (AISAP)",
+      "category": "Events",
+      "location": "San Francisco, USA",
+      "deadline": "2026-12-21",
+      "startDate": "2026-12-21",
+      "availableFrom": null,
+      "detail": "General introduction to various AI risks. Features some discussion of loss of control, including the path from AGI to superintelligence, alignment faking research, and expert estimates of extinction risk.",
+      "url": "https://luma.com/1wia0g9l",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -9379,6 +9454,21 @@
       "status": "Check source"
     },
     {
+      "id": "funding-reccf1LBDCfcKxm35",
+      "title": "BlueDot Impact: Short Timelines Orientation Fund (STOF)",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": "2026-12-31",
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Funds people to step back, make a short-timelines plan for their AI safety work, and start executing on it. Covers up to three months of expenses, such as living costs and travel.",
+      "url": "https://bluedot.org/grants/stof",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "funding-recuCwbbiYA20ujf7",
       "title": "FAR.AI: Grantmaking",
       "organisation": "",
@@ -9508,7 +9598,7 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "Awards grants and prizes for corrigibility research – aiming to ensure AI keeps humans informed and in control. Managed by Max Harms and housed at Lightcone Infrastructure.",
-      "url": "https://corrigibilityresearch.org/",
+      "url": "https://corrigibilityresearch.org/fund/",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
