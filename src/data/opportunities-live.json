@@ -1,8 +1,128 @@
 {
-  "updatedAt": "2026-12-11T00:07:16.984Z",
+  "updatedAt": "2026-12-12T00:28:33.538Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
+    {
+      "id": "jobs-recrVJD8ExNPcOUVv",
+      "title": "Various Opportunities",
+      "organisation": "Nightingale Collective",
+      "category": "Jobs",
+      "location": "Remote (USA); San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll join Nightingale through a single application covering several open positions.\n* Apply for Member of Technical Staff, or Member of Staff in strategy, communications, policy or operations.\n* Contribute to the Nightingale Collective's mission of bringing together people across the development of AGI to surface risks, challenges, and better paths forward.",
+      "url": "https://nightingalecollective.org/jobs/",
+      "source": "AISafety.com",
+      "experience": "Multiple experience levels",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recKrYNJg04e0rZy6",
+      "title": "Chief of Staff",
+      "organisation": "Sage",
+      "category": "Jobs",
+      "location": "USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll support leadership on special projects while managing grants, fundraising, and operations for a growing AI nonprofit.\n* Lead grant applications and fundraising initiatives including paperwork and donor management.\n* Coordinate Bay Area team activities, events, hackathons, conferences and team retreats.\n* Track project progress across researchers, engineers and contractors to maintain momentum.\n* Manage o",
+      "url": "https://jobs.ashbyhq.com/aidigest/f5a8b447-6d97-4525-8211-76cf559ba0ba",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-reclC9gSSlt5wlZE5",
+      "title": "Research Scientist, Risk Modelling – Cyber, CBRN or Loss of Control",
+      "organisation": "SaferAI",
+      "category": "Jobs",
+      "location": "Paris, France; London, UK; San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll build quantitative risk models for threat scenarios in cyber, CBRN or loss of control, using domain expertise and Bayesian networks.\n* Define high-impact scenarios and decompose them into harm pathways, identifying key bottlenecks and protective factors.\n* Establish baseline estimates of actor capabilities and attack success rates from incident data and scientific literature.\n* Assess how AI changes each",
+      "url": "https://www.safer-ai.org/jobs/research-scientist-risk-modeling-cyber-cbrn-loss-of-control",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recsgWjJc0akHl1Qe",
+      "title": "Research Scientist, Risk Modelling, Science of Evals",
+      "organisation": "SaferAI",
+      "category": "Jobs",
+      "location": "Paris, France; London, UK; San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll connect evaluation evidence to quantitative risk estimates for frontier AI across cyber, CBRN and loss-of-control.\n* Identify measurement priorities through sensitivity analysis to reduce uncertainty in risk models.\n* Build Bayesian network models in reproducible Python code for scenario decomposition and uncertainty propagation.\n* Map evaluation performance to risk parameters, handling benchmark saturat",
+      "url": "https://www.safer-ai.org/jobs/research-scientist-risk-modeling-science-of-evals",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recz99kOhSjVPKk3R",
+      "title": "Founding UX Research Engineer, Human Data",
+      "organisation": "Sampura Research",
+      "category": "Jobs",
+      "location": "London, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead the Human Data quality workstream, improving how humans and AI judges collaborate across our safety research.\n* Analyze collected human annotator data to identify where and why performance falls short.\n* Design and launch human data collections end-to-end, including task design, annotator guidelines and quality control.\n* Improve data quality through UI enhancements, cognitive forcing functions, and",
+      "url": "https://jobs.ashbyhq.com/sampura/62476743-ae9c-437e-bfb1-78c796026ca9",
+      "source": "AISafety.com",
+      "experience": "Multiple experience levels",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recUbXOdHH4mQ035P",
+      "title": "Research Engineer, AI Risk Modeling",
+      "organisation": "Institute for Security and Technology",
+      "category": "Jobs",
+      "location": "Remote (USA); San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll design statistical models and measurement frameworks that turn AI risk concepts into decision-making tools for labs, evaluators and policymakers.\n* Design research methods for AI risk modeling using causal inference, Bayesian methods and longitudinal analysis.\n* Develop and validate models of risk dynamics, intervention effectiveness and capability thresholds.\n* Build measurement frameworks, data pipelin",
+      "url": "https://securityandtechnology.org/careers/research-engineer-ai-risk-modeling/",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recZXSBNQ3yrUuGlp",
+      "title": "Research Scientist, Risk Modelling Methods",
+      "organisation": "SaferAI",
+      "category": "Jobs",
+      "location": "Paris, France; London, UK; San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll develop quantitative risk modeling methods for frontier AI by structuring harm pathways into estimable models.\n* Build probabilistic models using Bayesian networks and Monte Carlo methods to quantify frontier AI risks.\n* Design expert elicitation protocols to gather and combine expert judgments for risk estimation.\n* Write reproducible Python code for modeling tools and translate risk estimates into acti",
+      "url": "https://www.safer-ai.org/jobs/research-scientist-risk-modeling-methods",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-receUj9LO84MFxNCH",
+      "title": "Research Scientist, Frontier AI Trajectories",
+      "organisation": "UK Government, AI Security Institute",
+      "category": "Jobs",
+      "location": "London, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll build AISI's technical understanding of frontier AI capabilities to inform government decisions.\n* Assess frontier AI capabilities by analysing testing results and benchmarks to track progress on key thresholds.\n* Identify technical drivers and investigate how capabilities may develop in different future scenarios.\n* Provide authoritative judgements on AI progress pace for UK national security and policy",
+      "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5075306101",
+      "source": "AISafety.com",
+      "experience": "Multiple experience levels",
+      "status": "Check source"
+    },
     {
       "id": "jobs-recvP5KzgkteR1UEd",
       "title": "Expression of Interest, Various Profiles",
@@ -988,7 +1108,7 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "* In this role, you'll provide timely commentary on AI news and support advocacy work with journalists and policymakers.\n* Monitor AI news daily and draft rapid social media responses for LinkedIn and X.\n* Write and edit longer-form content including op-eds, blog posts, press releases and newsletters.\n* Answer journalist inquiries and translate policy work into clear, accessible content for general audiences.\n* Support advocac",
-      "url": "https://cesia.org/en/careers/communications-advocacy-officer/",
+      "url": "https://cesia.org/en/careers/editorial-media-officer-ai-policy/",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
       "status": "Check source"
@@ -1021,21 +1141,6 @@
       "url": "https://lyptusresearch.org/careers/computational-biologist/",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recFRvWtD0Gbl8eaf",
-      "title": "Research Analyst",
-      "organisation": "New York State, Office of the New York State Attorney General",
-      "category": "Jobs",
-      "location": "New York, NY, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll research AI and technology issues to support policy development, enforcement of AI laws, and investigations.\n* Track and evaluate state and federal AI and technology regulations.\n* Design investigations by gathering facts through online research, databases, and analytical techniques.\n* Synthesize complex data into reports, presentations, and visualizations.\n* Collaborate with attorneys and OAG teams to e",
-      "url": "https://ag.ny.gov/sites/default/files/2026-11/asset_nyc_ra_6470-web.pdf",
-      "source": "AISafety.com",
-      "experience": "Entry-level",
       "status": "Check source"
     },
     {
@@ -1081,36 +1186,6 @@
       "url": "https://jobs.ashbyhq.com/far.ai/e003adfd-3208-4f07-b58b-c36a0f709de6?embed=js",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recDLv9qSQymhshzT",
-      "title": "Programme Coordinator, London AI Safety Research Labs",
-      "organisation": "Arcadia Impact",
-      "category": "Jobs",
-      "location": "London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll manage research teams, facilitating their progress and supporting fellows to deliver high-quality outcomes.\n* Conduct 1-1 sessions with participants and coordinate feedback between teams and staff to resolve issues and support careers.\n* Support recruitment by designing selection processes, screening applications, and building applicant pipelines.\n* Coordinate programme logistics including schedules, boo",
-      "url": "https://www.arcadiaimpact.org/careers/programme-coordinator-lasr-labs",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recRqSwnh3vWdEx1w",
-      "title": "Senior Counsel",
-      "organisation": "New York State, Office of the New York State Attorney General",
-      "category": "Jobs",
-      "location": "New York, NY, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll serve as a Senior Counsel in the ASSET Unit, addressing AI impacts on public safety, consumer protection, child safety, and data privacy.\n* Develop AI policy proposals and work with stakeholders to advance safety and accountability outcomes.\n* Draft regulations and guidance for AI and technology-related laws, including the RAISE Act enforcement.\n* Create enforcement frameworks to investigate potential vi",
-      "url": "https://ag.ny.gov/sites/default/files/2026-11/asset_nyc_sc_3930-web.pdf",
-      "source": "AISafety.com",
-      "experience": "Senior (10+ years experience)",
       "status": "Check source"
     },
     {
@@ -1169,21 +1244,6 @@
       "availableFrom": null,
       "detail": "* In this role, you'll lead fellowship training that prepares journalists and AI specialists to report on artificial intelligence.\n* Lead the AI Journalism Fundamentals course, overseeing curricula, teaching staff, and fellow progress.\n* Plan and host the annual fellowship summit in San Francisco and manage two annual team retreats.\n* Manage a Training team of two senior program associates and develop ongoing programming.\n* Sh",
       "url": "https://www.tarbellcenter.org/careers/head-of-training",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recdskGEleEl1RrZS",
-      "title": "Assistant Attorneys General",
-      "organisation": "New York State, Office of the New York State Attorney General",
-      "category": "Jobs",
-      "location": "New York, NY, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll evaluate AI and emerging technology risks, develop policy proposals, and enforce AI-related laws.\n* Draft regulations and guidance to protect public safety, consumer rights, child protection, and data privacy.\n* Create scalable enforcement frameworks to investigate violations of AI and technology-related legislation.\n* Act as an AI policy subject matter expert, advising internal stakeholders and leading ",
-      "url": "https://ag.ny.gov/sites/default/files/2026-11/asset_nyc_aag_3929-web.pdf",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
       "status": "Check source"
@@ -1984,6 +2044,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recpGPqI7YzFzeFf9",
+      "title": "Research Scientist / Research Engineer",
+      "organisation": "Mycelium",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll conduct ML research on robust moral values in AI character, with a focus on animal welfare and other neglected beings.\n* Build benchmarks, evals and training sets that measure and shape the moral character of frontier AI systems.\n* Develop scenarios and grading rubrics, validate LLM judges and run evals across frontier and open-weight models.\n* Design experiments on how fine-tuning on animal welfare data",
+      "url": "https://www.projectmycelium.ai/careers/research-scientist-engineer",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recZpq4I9F9nknP2I",
       "title": "Researcher, Frontier Robustness",
       "organisation": "Open AI",
@@ -2149,18 +2224,18 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recY5v4obPY2hyYYa",
-      "title": "Distinguished Chair, Space Defense Policy",
-      "organisation": "RAND Corporation",
+      "id": "jobs-recVSiAjXtxiJyvom",
+      "title": "Communications Associate",
+      "organisation": "Evitable",
       "category": "Jobs",
-      "location": "Washington, DC metro area, USA; Pittsburgh, PA, USA; Los Angeles, CA, USA",
+      "location": "San Francisco Bay Area, USA",
       "deadline": null,
       "startDate": null,
       "availableFrom": null,
-      "detail": "* In this role, you'll lead independent research on the most consequential space defense challenges facing the US Space Force and Department of War.\n* Analyse deterrence and escalation, resilience, commercial integration, command and control and force design in the space domain.\n* Shape RAND's space research agenda by identifying the most important analytic gaps.\n* Lead multidisciplinary research teams and brief findings to se",
-      "url": "https://rand.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689",
+      "detail": "* In this role, you'll keep Evitable's communications team running day to day, from media monitoring to scheduling and administrative support.\n* Monitor daily news on AI risk and AI policy and send a regular digest to the communications team.\n* Log press coverage, vet and route inbound media requests, and coordinate interview logistics with reporters and producers.\n* Draft interview briefing documents covering the outlet, repo",
+      "url": "https://evitable.breezy.hr/p/a7a05290d559-communications-associate/apply",
       "source": "AISafety.com",
-      "experience": "Senior (10+ years experience)",
+      "experience": "Entry-level, Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -2899,21 +2974,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recrVJD8ExNPcOUVv",
-      "title": "Various Opportunities",
-      "organisation": "Nightingale Collective",
-      "category": "Jobs",
-      "location": "Remote (USA); San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll join Nightingale through a single application covering several open positions.\n* Apply for Member of Technical Staff, or Member of Staff in strategy, communications, policy or operations.\n* Contribute to the Nightingale Collective's mission of bringing together people across the development of AGI to surface risks, challenges, and better paths forward.",
-      "url": "https://nightingalecollective.org/jobs/",
-      "source": "AISafety.com",
-      "experience": "Multiple experience levels",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recnYQTyyCJimfxHV",
       "title": "Conceptual Reasoning Researcher",
       "organisation": "Trajectory Labs, PBC",
@@ -3439,21 +3499,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recqXHreDgnNQ3v4N",
-      "title": "Member of Technical Staff, AI Safety",
-      "organisation": "Trajectory Labs, PBC",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll build safety data pipelines, environments, and evaluations to make frontier AI models safer.\n* Develop evaluations, RL environments, and training-data systems alongside technical leads.\n* Write production code, implement tests, debug systems, and improve reliability.\n* Build reusable tools and infrastructure to accelerate project development and deployment.\n* Collaborate with engineers and researchers to",
-      "url": "https://jobs.ashbyhq.com/trajectory-labs/47e5f4cd-6fc7-457b-87f3-144dd2376f7b",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-rec6auW1MFQVCFI31",
       "title": "Graphic Designer",
       "organisation": "The Midas Project",
@@ -3829,21 +3874,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recuYWbbAzhRPJTLu",
-      "title": "AI Research Scientist, Safety",
-      "organisation": "Bosch",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead AI safety and alignment research for autonomous systems and ADAS platforms.\n* Advance generative world models and simulation frameworks to evaluate driving edge cases.\n* Collaborate with global R&D teams to transfer safety frameworks into production pipelines.\n* Implement safety validation, out-of-distribution detection, and failure mode analysis methods.\n* Monitor emerging foundation models and rep",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148861239-ai-research-scientist-safety?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recwEeuNa9HUAr7Mu",
       "title": "Model Policy Manager, Agentic Safety",
       "organisation": "Open AI",
@@ -3871,21 +3901,6 @@
       "url": "https://job-boards.greenhouse.io/lawzero/jobs/4409412009",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recZBNa1PgF91dLbZ",
-      "title": "Head of Evals",
-      "organisation": "Trajectory Labs, PBC",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll own evaluations across Trajectory, ensuring AI safety data are ready for customers and building evals that assess model safety.\n* Create evals to ensure collected data are robust and meet customer requirements.\n* Review tasks, transcripts, and submissions to maintain quality standards.\n* Automate review patterns into agent skills and pipeline automation.\n* Study model successes and failures to identify n",
-      "url": "https://jobs.ashbyhq.com/trajectory-labs/ba756ba4-424b-4f2c-a8f4-8f0ae1a7ee75",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -4354,21 +4369,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rec1zBeixNmG0lBU4",
-      "title": "Evals Lead, AI Red Teaming",
-      "organisation": "Trajectory Labs, PBC",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll own the evaluation pipeline for prompt injection red-teaming, ensuring quality standards for what ships to frontier lab customers.\n* Review and assess tasks, transcripts, and submissions to maintain rigorous evaluation standards.\n* Design new evaluation methodologies and task types targeting model vulnerabilities.\n* Build agent tooling and pipeline automation to scale your evaluation judgment.\n* Improve ",
-      "url": "https://jobs.ashbyhq.com/trajectory-labs/46c81b28-b2c7-4f2b-a1d3-4445868570fc",
-      "source": "AISafety.com",
-      "experience": "Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recdXFPgJRu3WmOIH",
       "title": "Member of Technical Staff, Embedded Assessments",
       "organisation": "METR",
@@ -4789,21 +4789,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recOTncvBi29GJgGr",
-      "title": "Policy Advisor",
-      "organisation": "Control AI",
-      "category": "Jobs",
-      "location": "Washington, DC metro area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll brief members of Congress and the broader US government on the national security threat posed by superintelligent AI. \n* Lead outreach to congressional offices, craft targeted messages, and secure meetings with members. \n* Meet and brief congressional staffers, members of Congress, and civil servants on the state of AI, the threat of human extinction posed by superintelligence, and ways the US can lead i",
-      "url": "https://jobs.eu.lever.co/controlai/f1906abe-2940-4949-a6a3-151d43b954a6",
-      "source": "AISafety.com",
-      "experience": "Multiple experience levels",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recY1XLFqZRk2tY7T",
       "title": "Member of Technical Staff",
       "organisation": "Lucid Computing",
@@ -5086,21 +5071,6 @@
       "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/4941583101",
       "source": "AISafety.com",
       "experience": "Multiple experience levels",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recgigRpqdhQGdJGF",
-      "title": "Tech Lead, AI Safety",
-      "organisation": "Trajectory Labs, PBC",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead a team designing critical safety and alignment evaluations for frontier AI labs.\n* Partner directly with researchers at frontier labs to solve key safety problems.\n* Design evaluations measuring important model failure modes and behaviors.\n* Develop RL environments and datasets that improve model safety and alignment.\n* Make technical and operational decisions that shape AI safety outcomes.",
-      "url": "https://jobs.ashbyhq.com/trajectory-labs/335b9356-7218-474f-8c51-1ebf1fbb1002",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -5476,21 +5446,6 @@
       "url": "https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4?departmentId=7130c75e-15b8-493c-959f-e9b8ea5c1c09",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-receEv67gm0VhfTyb",
-      "title": "Research Engineer",
-      "organisation": "Resolution",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA; London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll drive both research and core infrastructure that scales alignment research through automation and engineering excellence.\n* Build agentic research infrastructure including experiment orchestration, hypothesis generation, automated analysis pipelines, and autoformalization tooling.\n* Develop and maintain distributed training, experiment, and evaluation infrastructure across research programs.\n* Contribute",
-      "url": "https://jobs.ashbyhq.com/resolution/ee8f984b-dc19-46e6-93a6-ad4ba66f69ae",
-      "source": "AISafety.com",
-      "experience": "Multiple experience levels",
       "status": "Check source"
     },
     {
@@ -7279,6 +7234,21 @@
       "status": "Check source"
     },
     {
+      "id": "jobs-recaRRThg8BTNdwWz",
+      "title": "Project Officer, International Coordination",
+      "organisation": "General-Purpose AI Policy Lab",
+      "category": "Jobs",
+      "location": "Paris, France",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "- In this role, you will be responsible for organising and preparing dialogues between international researchers on general-purpose AI issues. \n- Facilitate high-level scientific and intellectual exchanges. Organise international dialogues, including agenda preparation, coordination of interventions, and synthesis of discussions. \n- Design and implement international scientific events such as workshops, seminars, and conferenc",
+      "url": "https://www.linkedin.com/posts/gpai-policy-lab_project-officer-international-coordination-activity-7297155426943422464-MhxW/",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
       "id": "jobs-recS8L0or0bnGCgRl",
       "title": "Security Engineer, Application Security, Seattle",
       "organisation": "Open AI",
@@ -7709,21 +7679,6 @@
       "availableFrom": null,
       "detail": "Program by BlueDot Impact for people planning to work on AI safety. Covers the whole field – threats, plans, organizations, and open disagreements – through lectures, small discussion groups, and weekly blog posts.",
       "url": "https://bluedot.org/programs/deep-field",
-      "source": "AISafety.com",
-      "experience": "Mid",
-      "status": "Check source"
-    },
-    {
-      "id": "training-reckjoC9BgXtFz1I9",
-      "title": "AI Evaluation Programme: 2027",
-      "organisation": "",
-      "category": "Fellowships & training",
-      "location": "Online",
-      "deadline": "2026-12-11",
-      "startDate": "2027-02-01",
-      "availableFrom": null,
-      "detail": "For graduate students, early-career researchers, and professionals. Modules include adversarial evaluations and red teaming, mechanistic interpretability, and misuse and extreme risk – alongside a team capstone study.",
-      "url": "https://ai-evaluation.org/",
       "source": "AISafety.com",
       "experience": "Mid",
       "status": "Check source"
@@ -8749,6 +8704,21 @@
       "status": "Check source"
     },
     {
+      "id": "training-rec2ReBzSHnFEQG8L",
+      "title": "International Programme on AI Evaluation: Capabilities & Safety",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Program by the Valencian Graduate School and Research Network of Artificial Intelligence (ValgrAI) for graduate students, early-career researchers, and professionals. Modules include misuse and extreme risk.",
+      "url": "https://ai-evaluation.org/",
+      "source": "AISafety.com",
+      "experience": "Mid",
+      "status": "Check source"
+    },
+    {
       "id": "training-rechpNtQUj1Xm5d9j",
       "title": "Lens Academy courses",
       "organisation": "",
@@ -8789,21 +8759,6 @@
       "availableFrom": null,
       "detail": "Participants prototype a tool, program, or other idea to help AI safety grantmaking keep up as funding outgrows grantmakers. Tracks include launching more options to fund, evaluating proposals, and distributing money.",
       "url": "https://mangrove.one/hackathon/grantmaking-50x",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "events-recp9qraeedBd0SWQ",
-      "title": "Rogue AI: Early Warning & Attribution Hackathon",
-      "organisation": "Apart Research",
-      "category": "Events",
-      "location": "Online",
-      "deadline": "2026-12-11",
-      "startDate": "2026-12-11",
-      "availableFrom": null,
-      "detail": "Teams build tools that tell whether a human, or nobody, is steering an AI agent behind an incident. Tracks cover attribution classifiers, agent setups that evade attribution, and finding rogue agents in the wild.",
-      "url": "https://apartresearch.com/sprints/agent-attribution-2026",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
