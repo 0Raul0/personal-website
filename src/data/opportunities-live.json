@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:28:33.538Z",
+  "updatedAt": "2026-12-12T23:04:20.385Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -1003,7 +1003,7 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "* In this role, you'll lead information security for a nonprofit supporting AI insiders who want to raise concerns.\n* Design and enforce internal security policies, access controls, data governance and incident response.\n* Train whistleblowers, partners and staff on operational security, source protection and counter-forensics.\n* Provision secure devices and provide urgent security support to insiders and coalition members.\n* ",
-      "url": "https://join.com/companies/aiwiorg/16982639-head-of-security",
+      "url": "https://join.com/companies/aiwiorg/17022196-head-of-security",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
       "status": "Check source"
@@ -1684,21 +1684,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recDO54RB3d7EWSuN",
-      "title": "Junior Researcher, AI Safety",
-      "organisation": "Andon Labs",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll become an expert in understanding why Andon Labs' AI agents take the actions they do in real-world autonomous organizations.\n* Read and analyze traces from the lab's real-world deployments, such as its AI-run store, café and radio stations.\n* Create and test hypotheses about what drives agent behavior.\n* Use your findings to inform how the lab builds its monitoring and control protocols.\n* Contribute to ",
-      "url": "https://andonlabs.notion.site/77b51e560a9582eb88110158b4b4fd53?pvs=105",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recXSwe7TaMsh2lze",
       "title": "Model Safety Investigations Specialist",
       "organisation": "10a Labs",
@@ -2236,6 +2221,21 @@
       "url": "https://evitable.breezy.hr/p/a7a05290d559-communications-associate/apply",
       "source": "AISafety.com",
       "experience": "Entry-level, Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recY5v4obPY2hyYYa",
+      "title": "Distinguished Chair, Space Defense Policy",
+      "organisation": "RAND Corporation",
+      "category": "Jobs",
+      "location": "Washington, DC metro area, USA; Pittsburgh, PA, USA; Los Angeles, CA, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll lead independent research on the most consequential space defense challenges facing the US Space Force and Department of War.\n* Analyse deterrence and escalation, resilience, commercial integration, command and control and force design in the space domain.\n* Shape RAND's space research agenda by identifying the most important analytic gaps.\n* Lead multidisciplinary research teams and brief findings to se",
+      "url": "https://rand.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689",
+      "source": "AISafety.com",
+      "experience": "Senior (10+ years experience)",
       "status": "Check source"
     },
     {
@@ -3964,21 +3964,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recyDuLMzuo19rsY2",
-      "title": "IT and Security Manager",
-      "organisation": "FAR AI",
-      "category": "Jobs",
-      "location": "Remote (USA); San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll own IT operations and security infrastructure for a growing AI safety organization, managing accounts, devices, identity systems, and team support.\n* Remediate known security gaps including access controls, endpoint hardening, data protection, and vendor risk assessment.\n* Build self-serve infrastructure and processes to reduce manual work across teams.\n* Work cross-functionally with Research, Operations",
-      "url": "https://jobs.ashbyhq.com/far.ai/63ea21ca-e713-426e-98b5-b4d197a92983?embed=js",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recS9TZ8mY86yG9gY",
       "title": "Business Operations Manager",
       "organisation": "Constellation",
@@ -5164,21 +5149,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recvKGRTyMhH1teNc",
-      "title": "Research Engineer, AI Safety and Evals",
-      "organisation": "Andon Labs",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll design and run evaluations probing AI behavior in real-world deployments to ensure safety and alignment.\n* Determine what to measure and how to capture AI safety across deployed autonomous organisations.\n* Interpret evaluation results and identify patterns in AI behavior that indicate misalignment.\n* Implement control protocols to keep Safe Autonomous Organisations secure and aligned.\n* Execute experimen",
-      "url": "https://andonlabs.notion.site/32851e560a9581ea910ff74837b37806?pvs=105",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-reczBbm1b3Zu8sVzU",
       "title": "Team Member, Scaling Safe Autonomous Organizations",
       "organisation": "Andon Labs",
@@ -5188,7 +5158,7 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "* In this role, you'll scale Safe Autonomous Organizations by identifying ventures, building agentic systems, and deploying agents into the real world.\n* Identify promising new SAO ventures across diverse sectors to test AI safety in real-world environments.\n* Design and build autonomous agent systems with real-world integrations and safety protocols.\n* Deploy and operate agents in production environments across various indust",
-      "url": "https://andonlabs.notion.site/32851e560a95816d8df3feb0dd3cba75",
+      "url": "https://andonlabs.notion.site/32851e560a95816d8df3feb0dd3cba75?pvs=105",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
       "status": "Check source"
