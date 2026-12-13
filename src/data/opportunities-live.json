@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:04:20.385Z",
+  "updatedAt": "2026-12-13T22:50:10.323Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -7644,7 +7644,7 @@
       "organisation": "",
       "category": "Fellowships & training",
       "location": "San Francisco, USA",
-      "deadline": "2026-12-14",
+      "deadline": "2026-12-15",
       "startDate": "2027-02-01",
       "availableFrom": null,
       "detail": "Program by BlueDot Impact for people planning to work on AI safety. Covers the whole field – threats, plans, organizations, and open disagreements – through lectures, small discussion groups, and weekly blog posts.",
@@ -8719,6 +8719,21 @@
       "status": "Check source"
     },
     {
+      "id": "events-rec9IYVFPfXHf1Nlk",
+      "title": "Preserving the Human Veto: AI, Power and Who Decides",
+      "organisation": "Via Lattea",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2027-01-12",
+      "startDate": "2026-12-10",
+      "availableFrom": null,
+      "detail": "Two conversation-led sessions for NGO staff, activists, and volunteers, who can join one or both. Maps how AI shifts power and where the public loses its say, then turns concern into campaign angles and next steps.",
+      "url": "https://vialattea.org/workshops/",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "events-rechd8jOifRt44gXW",
       "title": "Grantmaking 50x Hackathon",
       "organisation": "Mangrove",
@@ -8729,21 +8744,6 @@
       "availableFrom": null,
       "detail": "Participants prototype a tool, program, or other idea to help AI safety grantmaking keep up as funding outgrows grantmakers. Tracks include launching more options to fund, evaluating proposals, and distributing money.",
       "url": "https://mangrove.one/hackathon/grantmaking-50x",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "events-recz266YDDGaHtF92",
-      "title": "AI Safety Social @ NeurIPS Sydney",
-      "organisation": "Successif",
-      "category": "Events",
-      "location": "Sydney, Australia",
-      "deadline": "2026-12-12",
-      "startDate": "2026-12-12",
-      "availableFrom": null,
-      "detail": "Brings together AI safety researchers and engineers attending NeurIPS to connect in a relaxed, informal setting.",
-      "url": "https://luma.com/successif-social-neurips2026",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
