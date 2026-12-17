@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:56:32.666Z",
+  "updatedAt": "2026-12-17T14:19:11.512Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -103,7 +103,22 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "* In this role, you'll research and develop policy and legislative proposals for overseeing AI across the US national security apparatus.\n* Analyse existing oversight authorities, such as congressional reporting requirements and inspector general access, to find gaps.\n* Draft congressional hearing questions, bill text, executive orders and agency policies.\n* Publish memos, reports and opinion pieces, and brief policymakers on ",
-      "url": "https://www.ai-oversight.org/careers",
+      "url": "https://www.ai-oversight.org/jobs/policy-researcher",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recykcxeYXi5DIo3J",
+      "title": "Junior Oversight Policy Analyst / Senior Oversight Policy Analyst",
+      "organisation": "AI Oversight",
+      "category": "Jobs",
+      "location": "Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll help government oversight bodies build the capacity to oversee AI systems used across national security agencies.\n* Convene inspectors general, the GAO, congressional committees and independent verification organizations to share methods.\n* Analyse existing oversight authorities to diagnose obstacles, and propose legislative or policy remedies.\n* Work with technical experts to define what records agencie",
+      "url": "https://www.ai-oversight.org/jobs/oversight-policy-analyst",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience), Senior (10+ years experience)",
       "status": "Check source"
@@ -634,21 +649,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rechM1cDrLxw11Dpf",
-      "title": "Research Engineer, Inspect Evals",
-      "organisation": "Generality Labs",
-      "category": "Jobs",
-      "location": "London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll improve and drive adoption of Inspect Evals, an open-source library of more than 100 AI safety evaluations.\n* Maintain the Inspect Evals repository and platform, and make it easier to register new evaluations.\n* Own an evaluation area such as cybersecurity, biology or misalignment, onboarding and maintaining its evaluations.\n* Gather feedback from users and use it to help set priorities.\n* Ship reliable,",
-      "url": "https://generality.org/careers/inspect-evals-research-engineer/",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recnOKOBVugEkvO79",
       "title": "Senior Technical Threat Investigator",
       "organisation": "Transluce",
@@ -1159,21 +1159,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rec66EdgsGnpb4Dnp",
-      "title": "Software Engineer, Science of Evaluation",
-      "organisation": "UK Government, AI Security Institute",
-      "category": "Jobs",
-      "location": "London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll build tools and systems that let researchers run large-scale multi-agent evaluations and experiments securely.\n* Build infrastructure that gives sandboxed agents shared workspaces and messaging, allocates compute and recovers from failures.\n* Create reusable tools that automate evaluation steps and help the team use coding agents safely.\n* Extend oversight and analysis tools such as Transect and systems ",
-      "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5057829101",
-      "source": "AISafety.com",
-      "experience": "Multiple experience levels",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recFR9AHmLt9xlNhl",
       "title": "Programme Manager, Knowledge Exchange",
       "organisation": "London Initiative for Safe AI",
@@ -1475,7 +1460,7 @@
     },
     {
       "id": "jobs-recOpG0YbDLbRVIA4",
-      "title": "Operations Lead",
+      "title": "Operations Lead (US)",
       "organisation": "Outcapped",
       "category": "Jobs",
       "location": "Remote (Global)",
@@ -2179,21 +2164,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-reczHF24jI7HmL8zq",
-      "title": "Communications Director",
-      "organisation": "Irreplaceable",
-      "category": "Jobs",
-      "location": "New York, NY, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll drive communications strategy across email, SMS, social media, and video to amplify voices and mobilise supporters on AI policy.\n* Build narrative strategies and shape the organisation's voice, positioning, and brand identity.\n* Grow supporter lists through email and SMS programs and turn engagement into grassroots action on campaigns.\n* Plan and deploy rapid-response digital campaigns and social content",
-      "url": "https://tally.so/r/zEM0EM",
-      "source": "AISafety.com",
-      "experience": "Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recBkml2VZly3UI1H",
       "title": "U.S. Policy Associate",
       "organisation": "Lucid Computing",
@@ -2206,21 +2176,6 @@
       "url": "https://jobs.ashbyhq.com/lucidcomputing/fe4e37c3-dc1b-43b4-9881-5efe7fb3da44",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-rec0h1KOt6VaodVSi",
-      "title": "Political Director",
-      "organisation": "Irreplaceable",
-      "category": "Jobs",
-      "location": "Washington, DC metro area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll set Irreplaceable's federal and state political and policy strategies, building relationships to drive AI advocacy.\n* Design and execute electoral strategies in target states, manage endorsements, and ensure legal compliance.\n* Track legislative calendars, build power maps, and identify key decision-makers and swing targets on AI policy.\n* Lead government relations through Hill meetings, in-district enga",
-      "url": "https://tally.so/r/o9R0ex",
-      "source": "AISafety.com",
-      "experience": "Senior (10+ years experience)",
       "status": "Check source"
     },
     {
@@ -3061,21 +3016,6 @@
       "url": "https://jobs.ashbyhq.com/windfall/c9025836-a28b-40eb-9a24-e87793334ec7",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recGIRNa5mzbC05uT",
-      "title": "Operations Generalist, London",
-      "organisation": "MATS Research",
-      "category": "Jobs",
-      "location": "London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll keep the MATS program running smoothly while supporting fellows, mentors, and staff with operations.\n* Support fellows and staff by responding to requests and creating a productive environment.\n* Plan and support seminars, workshops, socials, and the end-of-program symposium including logistics and audio-visual support.\n* Coordinate facilities, vendors, catering, and manage fellow onboarding and offboard",
-      "url": "https://ats.rippling.com/en-US/mats-research/jobs/b0ffe070-1d05-47c4-b8b8-b09c9e0ba4b6",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -4081,21 +4021,6 @@
       "url": "https://jobs.gem.com/constellation-institute/am9icG9zdDodoB3zWRXNKrynJJGO5OkB",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recmWAHMIHKEDUCSg",
-      "title": "Tech Lead Manager, GPU Cluster Infrastructure",
-      "organisation": "FAR AI",
-      "category": "Jobs",
-      "location": "Remote (Global)",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead the infrastructure sub-team, setting technical direction for GPU clusters and staying hands-on for at least half your time.\n* Hire and grow senior engineers, scoping work and providing regular feedback.\n* Own systems design and debugging across scheduling, storage, networking, and GPU infrastructure.\n* Set security direction for shared clusters with AI agents, covering identity, access, and workload",
-      "url": "https://jobs.ashbyhq.com/far.ai/a5cc0d32-533a-4cee-bc28-3b494f331d34?embed=js",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -7369,6 +7294,21 @@
       "status": "Check source"
     },
     {
+      "id": "training-rec6KCIMyxFr8joUq",
+      "title": "Compute Governance Career Accelerator: 2027",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online",
+      "deadline": "2026-12-31",
+      "startDate": "2027-01-01",
+      "availableFrom": null,
+      "detail": "Seminars and written exercises on governing the chips, cloud, and energy behind advanced AI. Covers reporting duties, export controls, and verifying claims about AI training. Aimed at early-career practitioners.",
+      "url": "https://computefellows.org/",
+      "source": "AISafety.com",
+      "experience": "Mid",
+      "status": "Check source"
+    },
+    {
       "id": "training-recxNZRJHLWDV8otH",
       "title": "ASI Takeoff Facilitation Fellowship",
       "organisation": "",
@@ -7381,6 +7321,21 @@
       "url": "https://www.intelligencerising.org/opportunities",
       "source": "AISafety.com",
       "experience": "High",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recbPe2YizdFZvdhy",
+      "title": "T-Minus: Generalist Bootcamp",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Berkeley, USA",
+      "deadline": "2026-12-19",
+      "startDate": "2027-01-04",
+      "availableFrom": null,
+      "detail": "For university AI safety group organizers who think AI timelines may be short. Covers where AI is going and what people are doing about it, then participants scope a direct-impact project to run on campus.",
+      "url": "https://www.tminusbootcamp.org/",
+      "source": "AISafety.com",
+      "experience": "Low",
       "status": "Check source"
     },
     {
@@ -7415,7 +7370,7 @@
     },
     {
       "id": "training-recuqNMTQUeFKQlit",
-      "title": "Make your high-impact career pivot toward AI safety: Winter 2027 (Weekday)",
+      "title": "Make your high-impact career pivot toward AI safety: January 2027 (Weekday)",
       "organisation": "",
       "category": "Fellowships & training",
       "location": "Online",
@@ -7426,6 +7381,51 @@
       "url": "https://www.effectivealtruism.org/courses/bootcamp",
       "source": "AISafety.com",
       "experience": "Low",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recjjKX2apkSKWrtW",
+      "title": "Congressional AI Fellowship",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Washington D.C., USA",
+      "deadline": "2027-01-07",
+      "startDate": "2027-01-22",
+      "availableFrom": null,
+      "detail": "Frontier AI policy program by the Institute for AI Policy and Strategy (IAPS) for US House and Senate staff. Includes briefings on overseeing high-risk AI development and securing AI systems, plus a tabletop exercise.",
+      "url": "https://www.iaps.ai/congressional-ai-fellowship",
+      "source": "AISafety.com",
+      "experience": "Mid",
+      "status": "Check source"
+    },
+    {
+      "id": "training-rectdSFAa9qVivd8S",
+      "title": "Generalist Accelerator",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online & London, UK",
+      "deadline": "2026-12-18",
+      "startDate": "2027-01-30",
+      "availableFrom": null,
+      "detail": "Program by the London Interface for AI Safety (LIaiSE) for experienced professionals moving into AI safety, with a focus on strategy and operations. Includes workshops, talks, case studies, and a mentored project.",
+      "url": "https://liaiseai.xyz/programmes/generalist-accelerator/",
+      "source": "AISafety.com",
+      "experience": "Low",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recvnEAy4XeZ7U19d",
+      "title": "PRISM AI Safety Research Fellowship: 2027",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online",
+      "deadline": "2027-01-08",
+      "startDate": "2027-01-31",
+      "availableFrom": null,
+      "detail": "Research program where expert mentors guide teams of 4–5 fellows from research question to paper submission. Projects span technical and governance topics.",
+      "url": "https://prism-research.org/",
+      "source": "AISafety.com",
+      "experience": "Mid",
       "status": "Check source"
     },
     {
@@ -7444,21 +7444,6 @@
       "status": "Check source"
     },
     {
-      "id": "training-recmcXoMtUgDfdbSd",
-      "title": "Iliad Fellowship: February 2027",
-      "organisation": "",
-      "category": "Fellowships & training",
-      "location": "Bay Area, USA & London, UK",
-      "deadline": "2026-12-16",
-      "startDate": "2027-02-01",
-      "availableFrom": null,
-      "detail": "Mentored research in applied mathematics for alignment, preceded by a course covering the field. For PhD students, postdocs, and researchers of equivalent experience. About half of fellows go on to a research extension.",
-      "url": "https://www.iliad.ac/fellowship",
-      "source": "AISafety.com",
-      "experience": "High",
-      "status": "Check source"
-    },
-    {
       "id": "training-recNFR7QhJvQX26br",
       "title": "M3 Fellowship: Winter 2027",
       "organisation": "",
@@ -7471,6 +7456,36 @@
       "url": "https://m3fellowship.com/",
       "source": "AISafety.com",
       "experience": "High",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recPZF469nawQ3jp7",
+      "title": "Supervised Program for Alignment Research (SPAR): Spring 2027",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online",
+      "deadline": "2027-01-13",
+      "startDate": "2027-02-08",
+      "availableFrom": null,
+      "detail": "Program by Kairos where students and professionals work with mentors. Projects span technical AI safety, AI policy and strategy, and communications and fieldbuilding – ending with a demo day of posters and talks.",
+      "url": "https://sparai.org/",
+      "source": "AISafety.com",
+      "experience": "Low",
+      "status": "Check source"
+    },
+    {
+      "id": "training-rec8pxhY3Dug0sScu",
+      "title": "Winter School on Mechanistic Estimation for Neural Networks",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online & Berkeley, USA",
+      "deadline": null,
+      "startDate": "2027-02-16",
+      "availableFrom": null,
+      "detail": "Run by the Mathematical AI Safety Institute (MAISI) and the Alignment Research Center (ARC). Covers how to predict a neural network's behavior from the structure of its weights, and how this applies to alignment.",
+      "url": "https://www.slmath.org/workshops/1220",
+      "source": "AISafety.com",
+      "experience": "Low",
       "status": "Check source"
     },
     {
@@ -7576,6 +7591,21 @@
       "url": "https://www.iliad.ac/intensive",
       "source": "AISafety.com",
       "experience": "Mid",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recraUtUpAHxmv1FL",
+      "title": "Iliad Fellowship",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "San Francisco, USA & London, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Supports mentored research in applied mathematics for alignment, culminating in a research proposal. Aimed at PhD, postdoctoral, and similarly experienced researchers in math, physics, and related fields.",
+      "url": "https://www.iliad.ac/fellowship",
+      "source": "AISafety.com",
+      "experience": "High",
       "status": "Check source"
     },
     {
@@ -7801,21 +7831,6 @@
       "url": "https://framefellowship.com/",
       "source": "AISafety.com",
       "experience": "Mid",
-      "status": "Check source"
-    },
-    {
-      "id": "training-rectGZPQWFrvyhd3Z",
-      "title": "SPAR (Supervised Program for Alignment Research)",
-      "organisation": "",
-      "category": "Fellowships & training",
-      "location": "Online",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "Research program pairing mentees with experienced mentors on technical AI safety and governance projects, with compute and other project expenses funded. Each round ends in a virtual demo day.",
-      "url": "https://sparai.org/",
-      "source": "AISafety.com",
-      "experience": "Low",
       "status": "Check source"
     },
     {
@@ -8509,6 +8524,51 @@
       "status": "Check source"
     },
     {
+      "id": "events-rec3EbrOMM2q0CmDM",
+      "title": "BASE Fellowship Symposium: Cohort 2",
+      "organisation": "Black in AI Safety and Ethics (BASE)",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2026-12-18",
+      "startDate": "2026-12-17",
+      "availableFrom": null,
+      "detail": "Fellows present their AI safety research. Each lightning talk covers findings, methodologies, and outputs, followed by audience Q&A and discussion.",
+      "url": "https://luma.com/803j4mzj",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recVztRJEtw7fm3xy",
+      "title": "Seattle | AI Safety/Alignment Claude Meetup: Invited Research Talks",
+      "organisation": "Claude Community Events",
+      "category": "Events",
+      "location": "Seattle, USA",
+      "deadline": "2026-12-18",
+      "startDate": "2026-12-18",
+      "availableFrom": null,
+      "detail": "Covers how attack selection lowers safety in AI control evaluations, from work with Redwood Research. Also covers Luthien's lessons from building applied AI control and FAR.AI's work on evaluation awareness.",
+      "url": "https://luma.com/claude-6tdu",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recznOwstXMeEoFjT",
+      "title": "2027 AI Forecast: From Doom To Hope",
+      "organisation": "AI Safety Sweden",
+      "category": "Events",
+      "location": "Stockholm, Sweden",
+      "deadline": "2026-12-18",
+      "startDate": "2026-12-18",
+      "availableFrom": null,
+      "detail": "Futurist Anders Sandberg and AI alignment researcher Stuart Armstrong, former colleagues at Oxford's Future of Humanity Institute, discuss how AI safety has changed since 2012 and what is needed in the year ahead.",
+      "url": "https://luma.com/0wutzxpg",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "events-recSWTy1Gd1C3CQco",
       "title": "Where is AI in 2026 and Where is it Going?",
       "organisation": "AI Safety Awareness Project (AISAP)",
@@ -8539,6 +8599,66 @@
       "status": "Check source"
     },
     {
+      "id": "events-recx2H35Fe6qGM8U7",
+      "title": "Getting Into AI Safety",
+      "organisation": "Black in AI Safety and Ethics (BASE)",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2026-12-22",
+      "startDate": "2026-12-22",
+      "availableFrom": null,
+      "detail": "Lawrence Wagner, a former MATS research manager, shares what helped him start out without connections. Covers finding opportunities, feedback, and mentors. Especially for Black researchers and others underrepresented.",
+      "url": "https://luma.com/paujor47",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recwqhn3vFQCTVknE",
+      "title": "PauseAI Slovakia First Country Call",
+      "organisation": "PauseAI",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2026-12-30",
+      "startDate": "2026-12-30",
+      "availableFrom": null,
+      "detail": "Session for people concerned about catastrophic risk from AI, its rapid development, and lack of oversight. Explores whether the country could have its own PauseAI group, with space to share thoughts and ask questions.",
+      "url": "https://luma.com/3e4a2uez",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recTGFh7oGiV0R9D0",
+      "title": "Meetup: Academics pivoting to AIS (PhD)",
+      "organisation": "AI Safety San Francisco",
+      "category": "Events",
+      "location": "San Francisco, USA",
+      "deadline": "2027-01-07",
+      "startDate": "2027-01-07",
+      "availableFrom": null,
+      "detail": "Informal evening for researchers considering a move into AI safety to meet others doing the same. Limited to people with a PhD-level or traditional research background.",
+      "url": "https://luma.com/aisafety-academics",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-rec8blXzr29iwELVS",
+      "title": "AI Safety Virtual Songwriting Retreat",
+      "organisation": "Evelyn",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2027-01-16",
+      "startDate": "2027-01-16",
+      "availableFrom": null,
+      "detail": "Day-long retreat for writing original songs together about emerging risks from advanced AI. For beginners and experienced songwriters, using an instrument, laptop, or anything else they make music with.",
+      "url": "https://partiful.com/e/EhtigYwTU4JIT4TaF73g",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "events-rec7dAReOncFJBHPk",
       "title": "Technical Innovations for AI Policy (TIAP) Brussels Conference 2027",
       "organisation": "FAR.AI",
@@ -8564,6 +8684,21 @@
       "availableFrom": null,
       "detail": "Annual conference connecting experts from academia, policy groups, civil society, industry, and beyond. Focused on ensuring AI systems operate safely and ethically, through research, policy, and public understanding.",
       "url": "https://www.iaseai.org/our-programs/iaseai27",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recPTZxkNrri9z2ew",
+      "title": "Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future",
+      "organisation": "Intelligence Squared",
+      "category": "Events",
+      "location": "London, UK",
+      "deadline": "2027-02-17",
+      "startDate": "2027-02-17",
+      "availableFrom": null,
+      "detail": "Covers why humans cannot expect superintelligent machines to remain subservient, and what their emergence could mean for humanity's place in the universe. Draws on Hinton's new book, Smarter Than Us.",
+      "url": "https://www.eventbrite.co.uk/e/geoffrey-hinton-yuval-noah-harari-ai-and-humanitys-future-tickets-2004900633766",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
