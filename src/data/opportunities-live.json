@@ -1,8 +1,83 @@
 {
-  "updatedAt": "2026-12-17T14:19:11.512Z",
+  "updatedAt": "2026-12-18T13:49:48.380Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
+    {
+      "id": "jobs-reclfYeBWCuxRURID",
+      "title": "Recruitment Associate",
+      "organisation": "Tarbell Center for AI Journalism",
+      "category": "Jobs",
+      "location": "London, UK; San Francisco Bay Area, USA; New York, NY, USA; Washington, DC metro area, USA; Remote (USA); Remote (UK)",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll coordinate hiring rounds and manage recruitment logistics so hiring managers focus on decisions.\n* Support recruiting 30 fellows annually by managing logistics and candidate sourcing.\n* Build candidate lists and conduct initial outreach to passive candidates.\n* Manage candidate experience with timely, kind communication at every stage.\n* Improve hiring processes using data-driven recommendations and syst",
+      "url": "https://www.tarbellcenter.org/careers/recruitment-associate",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-rec5YfNhrsvbX4MBJ",
+      "title": "Research Operations Specialist, Alignment Team",
+      "organisation": "Arcadia Impact",
+      "category": "Jobs",
+      "location": "London, UK",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll support research projects by running human studies, building tools, and ensuring projects stay on track.\n* Run studies with human participants, handling recruiting, scheduling, onboarding, communication and payments.\n* Build and maintain tools researchers depend on, such as study interfaces and compute tracking systems using coding agents.\n* Serve as the operational contact for projects, keeping tasks up",
+      "url": "https://www.arcadiaimpact.org/careers/research-operations-specialist",
+      "source": "AISafety.com",
+      "experience": "Entry-level, Junior (1–4 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-rec77ah0DzZQBwZEH",
+      "title": "Research Manager",
+      "organisation": "MATS Research",
+      "category": "Jobs",
+      "location": "San Francisco Bay Area, USA; London, UK; Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll support and guide AI safety researchers through their projects, working with fellows and mentors to drive high-impact research.\n* Provide feedback and guidance on research directions, papers, and career trajectories.\n* Facilitate coordination between fellows, mentors, and stakeholders on collaborative projects.\n* Help develop research skills and maintain productivity through mentorship and structured sup",
+      "url": "https://ats.rippling.com/en-US/mats-research/jobs/4334d11c-e35c-494a-a53a-4fa10b256d1b",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recmktI0zSFqObhbI",
+      "title": "Procurement Policy Specialist",
+      "organisation": "AI Oversight",
+      "category": "Jobs",
+      "location": "Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll establish a new Pentagon AI procurement reform workstream, understanding AI deployment and identifying oversight requirements.\n* Publish reports and memos while briefing policymakers on procurement policy reform.\n* Support congressional committees and agencies overseeing Pentagon AI procurement systems.\n* Map oversight gaps, review contracts, and suggest requirements to prevent government price gouging.\n",
+      "url": "https://www.ai-oversight.org/jobs/procurement-policy-specialist",
+      "source": "AISafety.com",
+      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recT5v11FVy19YbpC",
+      "title": "Expression of Interest",
+      "organisation": "AI Oversight",
+      "category": "Jobs",
+      "location": "Washington, DC metro area, USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll take on a position you propose yourself at a nonprofit working on oversight of AI in national security.\n* Research how AI is developed and deployed across the national security apparatus.\n* Develop reforms that help oversight bodies carry out their missions as AI is adopted.\n* Support congressional and executive branch staff who act on the organization's findings.\n* Help build a small, early-stage team i",
+      "url": "https://airtable.com/appQkv3piry6yBjK7/pagKfWG8k46zW9jjU/form",
+      "source": "AISafety.com",
+      "experience": "Multiple experience levels",
+      "status": "Check source"
+    },
     {
       "id": "jobs-recLtc2Sh0acdN5gh",
       "title": "Director of Government Affairs",
@@ -331,21 +406,6 @@
       "url": "https://jobs.ashbyhq.com/biotrust/55771972-b416-4c99-ba18-cbb1b21722f7",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recdRxymyXwp395ZK",
-      "title": "Community Associate",
-      "organisation": "ERA",
-      "category": "Jobs",
-      "location": "Cambridge, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll build and maintain a thriving community across ERA fellows, alumni and the wider AI safety ecosystem.\n* Plan and deliver social programmes and milestone events including weekly socials to foster fellow connection.\n* Support community dynamics, monitor fellow wellbeing and serve as an alternative point of contact for concerns.\n* Design and run alumni engagement initiatives and mixers between ERA and the w",
-      "url": "https://docs.google.com/document/d/1-U33zLv7FYzh1CbCh5Pdiw5BLZpJkO_G1cyecIC8a9A/edit?tab=t.0#heading=h.ef5rwr46pgk9",
-      "source": "AISafety.com",
-      "experience": "Entry-level",
       "status": "Check source"
     },
     {
@@ -1639,21 +1699,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recGWBiBtdJS3UYdf",
-      "title": "Senior Policy Manager",
-      "organisation": "OpenMined",
-      "category": "Jobs",
-      "location": "Washington, DC metro area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead OpenMined's US policy agenda on AI oversight and verification, translating technical work for policymakers.\n* Develop policy positions on AI oversight and network-source AI while identifying critical policy windows.\n* Build relationships with Congress, Agencies, and state governments; form coalitions with privacy-tech and research organisations.\n* Collaborate with Product and Engineering teams to tr",
-      "url": "https://job-boards.greenhouse.io/openmined/jobs/4475895009",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recfkxqJD2z9pSUkz",
       "title": "Lead, High-Performance Computing and AI Infrastructure",
       "organisation": "Intelligence Security Laboratories",
@@ -2854,21 +2899,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rectqdS5jXKNYR66S",
-      "title": "Senior Media Manager",
-      "organisation": "FAR AI",
-      "category": "Jobs",
-      "location": "Remote (Global); Remote (USA)",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll own FAR.AI's earned media strategy to get AI safety research in front of policymakers and the public.\n* Build and maintain relationships with reporters covering AI policy at national and international outlets.\n* Decide which findings are news, which outlets to approach, and frame stories with researchers.\n* Prepare researchers for media appearances through message development, briefing notes and intervie",
-      "url": "https://jobs.ashbyhq.com/far.ai/7cbe4218-c470-48be-9444-f0733fb6ce77?embed=js",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recxlmSjCQdw0ojTY",
       "title": "Policy Counsel",
       "organisation": "CivAI",
@@ -3001,21 +3031,6 @@
       "url": "https://ats.rippling.com/en-US/mats-research/jobs/62cbbd7e-123e-4019-bc45-e34cdb7dd6ef",
       "source": "AISafety.com",
       "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recIC3IK3vrR34EGl",
-      "title": "Regional Principal, AI Economic Preparedness",
-      "organisation": "Windfall Trust",
-      "category": "Jobs",
-      "location": "Remote (Global)",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead a portfolio of AI economic preparedness programs with governments across a region.\n* Design and lead scenario workshops with senior officials to map AI's economic impacts and agree next steps.\n* Establish working groups of economists and officials to coordinate regional policy development.\n* Guide governments in developing early-warning indicators and national preparedness plans.\n* Build partnership",
-      "url": "https://jobs.ashbyhq.com/windfall/c9025836-a28b-40eb-9a24-e87793334ec7",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -3826,21 +3841,6 @@
       "url": "https://jobs.ashbyhq.com/SASH/a5101c4c-527e-48c1-9db3-8494d2a9fd89",
       "source": "AISafety.com",
       "experience": "Multiple experience levels",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recMYNFoZ8mkhTgCM",
-      "title": "Technical Recruiter",
-      "organisation": "Intelligence Security Laboratories",
-      "category": "Jobs",
-      "location": "Washington, DC metro area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll lead recruitment efforts to support ISL's rapid team expansion across technical and research disciplines.\n* Understand team capacity needs and develop strategic hiring plans for specialist and scarce talent.\n* Design work tests, scoring rubrics, and assessments to identify strong technical candidates across diverse disciplines.\n* Headhunt internationally for scarce skills and develop job descriptions wit",
-      "url": "https://jobs.ashbyhq.com/Intelligence-Security-Laboratories/36070bec-377c-4963-b646-ce149d1788aa?embed=js&customCssUrl=https%3A%2F%2Fintelligencesecuritylaboratories.org%2Fashby%2Fjob-board.css",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience), Mid (5–9 years experience)",
       "status": "Check source"
     },
     {
@@ -5174,21 +5174,6 @@
       "availableFrom": null,
       "detail": "* In this role, you'll lead high-impact empirical research on AI safety with large language models and frontier AI systems.\n* Design and run ML experiments end-to-end, training and fine-tuning transformer models and iterating on research directions.\n* Build and maintain datasets and benchmarks, then run distributed training and evaluation at scale.\n* Write and publish research with internal and external collaborators, contribu",
       "url": "https://job-boards.greenhouse.io/centerforartificialintelligencesafetyinc/jobs/4315227009",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recicpf7mTaSFf7Ve",
-      "title": "Technical Program Manager, Research",
-      "organisation": "FAR AI",
-      "category": "Jobs",
-      "location": "Remote (USA); San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll manage technical programs for research and infrastructure teams, owning projects end-to-end from conception to delivery.\n* Scope programs with clear milestones and keep multi-team work moving efficiently to a high technical standard.\n* Prioritize competing demands with research teams to focus effort on the highest-impact work.\n* Build and maintain compute and resource roadmaps by identifying bottlenecks ",
-      "url": "https://jobs.ashbyhq.com/far.ai/00763d58-c6ae-4334-a521-71e734a6a65b?embed=js",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
       "status": "Check source"
@@ -7399,6 +7384,21 @@
       "status": "Check source"
     },
     {
+      "id": "training-recAceF7ho1EYFvYP",
+      "title": "Impact First Residency: Winter 2027",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "London, UK",
+      "deadline": "2027-01-10",
+      "startDate": "2027-01-25",
+      "availableFrom": null,
+      "detail": "Students work in teams of 2–4 on an AI safety project with a mentor. Tracks cover technical AI safety, AI governance and strategy, and AI ecosystem building – ending with a report reviewed by field experts.",
+      "url": "https://www.impactfirst.org.uk/residency",
+      "source": "AISafety.com",
+      "experience": "Low",
+      "status": "Check source"
+    },
+    {
       "id": "training-rectdSFAa9qVivd8S",
       "title": "Generalist Accelerator",
       "organisation": "",
@@ -7516,6 +7516,21 @@
       "url": "https://safeaigermany.org/programmes/residential-fellowship/",
       "source": "AISafety.com",
       "experience": "Mid",
+      "status": "Check source"
+    },
+    {
+      "id": "training-rec9DsR1Gm5vvzfKD",
+      "title": "MATS: Summer 2027",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online & Berkeley, USA & London, UK",
+      "deadline": "2027-01-10",
+      "startDate": "2027-06-01",
+      "availableFrom": null,
+      "detail": "Research program connecting fellows with mentors across empirical, theory, strategy and forecasting, policy and governance, and systems security tracks. Includes workshops, talks, and office hours.",
+      "url": "https://www.matsprogram.org/program/summer-2027",
+      "source": "AISafety.com",
+      "experience": "High",
       "status": "Check source"
     },
     {
@@ -8419,21 +8434,6 @@
       "status": "Check source"
     },
     {
-      "id": "training-rec5XIcnYB0nUR97L",
-      "title": "Impact First Residency",
-      "organisation": "",
-      "category": "Fellowships & training",
-      "location": "London, UK",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "Students work in teams of 2–4 on an AI safety project with a mentor. Tracks cover technical AI safety, AI governance and strategy, and AI ecosystem building – ending with a report reviewed by field experts.",
-      "url": "https://www.impactfirst.org.uk/residency",
-      "source": "AISafety.com",
-      "experience": "Low",
-      "status": "Check source"
-    },
-    {
       "id": "training-recxzjEgVSubdNgVg",
       "title": "AI Security Bootcamp (AISB)",
       "organisation": "",
@@ -8629,6 +8629,21 @@
       "status": "Check source"
     },
     {
+      "id": "events-recy2izpvhK8L82Ba",
+      "title": "Win4AISafety Winter Challenge 2027",
+      "organisation": "SAIN Utrecht",
+      "category": "Events",
+      "location": "Utrecht, Netherlands",
+      "deadline": "2027-01-11",
+      "startDate": "2027-01-04",
+      "availableFrom": null,
+      "detail": "For people in the Netherlands. Participants research a question with weekly mentor check-ins and publish findings, judged per track. Tracks include AI governance and evals, with alignment faking as a suggested topic.",
+      "url": "https://www.kaggle.com/competitions/win-4-ai-safety-winter-challenge-2027",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "events-recTGFh7oGiV0R9D0",
       "title": "Meetup: Academics pivoting to AIS (PhD)",
       "organisation": "AI Safety San Francisco",
@@ -8639,6 +8654,21 @@
       "availableFrom": null,
       "detail": "Informal evening for researchers considering a move into AI safety to meet others doing the same. Limited to people with a PhD-level or traditional research background.",
       "url": "https://luma.com/aisafety-academics",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-rec0RamZ2cBiwHhpb",
+      "title": "Legal Discovery x Interpretability and Evals Research Sprint",
+      "organisation": "AI Plans",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2027-01-08",
+      "startDate": "2027-01-08",
+      "availableFrom": null,
+      "detail": "Explores how interpretability and evals could provide evidence in lawsuits over frontier AI models. Teams of AI safety researchers and legal discovery experts develop research proposals and present them.",
+      "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
