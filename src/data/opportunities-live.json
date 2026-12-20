@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:13:14.576Z",
+  "updatedAt": "2026-12-20T13:16:42.169Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -7351,21 +7351,6 @@
       "url": "https://www.intelligencerising.org/opportunities",
       "source": "AISafety.com",
       "experience": "High",
-      "status": "Check source"
-    },
-    {
-      "id": "training-recbPe2YizdFZvdhy",
-      "title": "T-Minus: Generalist Bootcamp",
-      "organisation": "",
-      "category": "Fellowships & training",
-      "location": "Berkeley, USA",
-      "deadline": "2026-12-19",
-      "startDate": "2027-01-04",
-      "availableFrom": null,
-      "detail": "For university AI safety group organizers who think AI timelines may be short. Covers where AI is going and what people are doing about it, then participants scope a direct-impact project to run on campus.",
-      "url": "https://www.tminusbootcamp.org/",
-      "source": "AISafety.com",
-      "experience": "Low",
       "status": "Check source"
     },
     {
