@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node -e \"const fs = require('node:fs'); fs.rmSync('dist', { recursive: true, force: true }); fs.mkdirSync('dist'); fs.writeFileSync('dist/404.html', '<!doctype html><meta name=robots content=noindex><title>Unavailable</title><p>This site is currently unavailable.</p>')\"",
     "preview": "astro preview",
     "astro": "astro",
     "format": "prettier --write .",
