@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:49:49.229Z",
+  "updatedAt": "2026-12-25T14:45:26.606Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -4109,21 +4109,6 @@
       "availableFrom": null,
       "detail": "* In this role, you'll provide Lean expertise and build infrastructure to support autoformalization efforts across research divisions.\n* Create proof harnesses and code review workflows to ensure reliable agent autoformalization outputs at scale.\n* Develop and maintain shared Lean libraries with clear abstractions and architecture supporting automated research.\n* Consolidate overlapping formalizations and establish shared foun",
       "url": "https://jobs.ashbyhq.com/resolution/55d2db0f-9484-4429-bdaa-d039a8f05217",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-rec3Eja1KuomRpdWe",
-      "title": "Senior Manager, Government Partnerships",
-      "organisation": "LawZero",
-      "category": "Jobs",
-      "location": "Montreal, Canada",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll develop and execute strategy to build a middle-power government coalition supporting LawZero.\n* Map national ecosystems and build relationships with key actors in government, research, safety and corporate communities.\n* Lead policy development on middle-powers engagement including planning toward a potential multi-stakeholder summit.\n* Shape public narrative through communications, op-eds and cultivatin",
-      "url": "https://job-boards.greenhouse.io/lawzero/jobs/4384914009",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
       "status": "Check source"
@@ -8570,7 +8555,7 @@
     },
     {
       "id": "training-reczLfFotU3eOa2OJ",
-      "title": "MARS (Mentorship for Alignment Research Students)",
+      "title": "MARS (Mentorship for Alignment Researchers)",
       "organisation": "",
       "category": "Fellowships & training",
       "location": "Online & UK",
@@ -9404,6 +9389,21 @@
       "availableFrom": null,
       "detail": "Accepts short papers on alignment, interpretability, scalable oversight, agent foundations, and multi-agent safety, mainly for poster presentation. Also welcomes attendees with no prior research experience.",
       "url": "https://www.tais2027.cc/",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recs1rcLRF55xThwr",
+      "title": "AI Transparency Conference (AITC) 2027",
+      "organisation": "COAI gGmbH",
+      "category": "Events",
+      "location": "Nuremberg, Germany",
+      "deadline": "2027-03-31",
+      "startDate": "2027-06-28",
+      "availableFrom": null,
+      "detail": "Brings together researchers working on interpretability, control, and governance. Covers the behavior of autonomous AI agents, audit tools, alignment verification, and safety testing.",
+      "url": "https://aitc2027.cc/",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
