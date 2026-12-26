@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:45:26.606Z",
+  "updatedAt": "2026-12-26T14:08:51.919Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -7339,21 +7339,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rec1r6HUi0gInrHxv",
-      "title": "Intern, Software Engineering",
-      "organisation": "Haize Labs",
-      "category": "Jobs",
-      "location": "New York, NY, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll help develop a reliability platform for LLM applications with a focus on testing, verification, and deployment.\n* Work directly with customers to adapt core R&D for different domains.\n* Build core infrastructure, cloud tooling, and UX around evaluation algorithms.\n* Ship tools used by AI application developers worldwide.\n* Contribute to developing new primitives, frameworks, and algorithms for robust LLM",
-      "url": "https://job-boards.greenhouse.io/haizelabs/jobs/4685944008",
-      "source": "AISafety.com",
-      "experience": "Entry-level",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recN6ummDuPteHNiS",
       "title": "Full-Stack Product Engineer",
       "organisation": "Transluce",
@@ -7531,21 +7516,6 @@
       "url": "https://www.linkedin.com/posts/jessedunietz_ai-nerds-come-support-my-team-at-nist-on-activity-7240864161662930945-WN-M/",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recdi0oCzNLFULf41",
-      "title": "Research Intern",
-      "organisation": "Haize Labs",
-      "category": "Jobs",
-      "location": "New York, NY, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "- We are looking for Software Engineers to help us to develop fundamental safety tooling for LLMs.\n- Work directly with customers to adapt core R&D for different domains.\n- Build out core infrastructure, cloud tooling, and UX around algorithms.\n- Deliver a delightful human-in-the-loop product experience.\n- Ship tools that are used by developers across the world.",
-      "url": "https://job-boards.greenhouse.io/haizelabs/jobs/4070377008",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -10340,7 +10310,7 @@
     },
     {
       "id": "funding-rec00J4avO31xTWJA",
-      "title": "Nonlinear AI Safety Advocacy Grants",
+      "title": "Nonlinear AI Safety Advocacy Funding",
       "organisation": "",
       "category": "Funding",
       "location": "",
