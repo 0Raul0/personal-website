@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:08:51.919Z",
+  "updatedAt": "2026-12-27T14:30:44.679Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -7639,21 +7639,6 @@
       "status": "Check source"
     },
     {
-      "id": "training-recqQfVZjY4wFeCSl",
-      "title": "AI, Power and Cooperation: A Winter Residency at Hostačov",
-      "organisation": "",
-      "category": "Fellowships & training",
-      "location": "Hostačov, Czech Republic",
-      "deadline": null,
-      "startDate": "2027-01-04",
-      "availableFrom": null,
-      "detail": "For people working on how AI is changing power, policy, and society. Residents mix their own research or writing with talks and shared projects on themes from AI power concentration to forecasting for policy.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS3pqan0ppbe-OS3OY4PzyRKkv5rxv6_xX_QS7C3xDAJ-Mvw/viewform",
-      "source": "AISafety.com",
-      "experience": "Low",
-      "status": "Check source"
-    },
-    {
       "id": "training-recuqNMTQUeFKQlit",
       "title": "Make your high-impact career pivot toward AI safety: January 2027 (Weekday)",
       "organisation": "",
@@ -7739,6 +7724,21 @@
       "availableFrom": null,
       "detail": "Course by AI Safety Montréal (AISM) using BlueDot Impact's AGI Strategy curriculum. Covers AI progress, pathways to harm, and strategies for the AGI transition. Monday or Wednesday groups, in English or French.",
       "url": "https://aisafetymontreal.org/courses/launchpad/",
+      "source": "AISafety.com",
+      "experience": "Low",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recqQfVZjY4wFeCSl",
+      "title": "AI, Power and Cooperation: A Winter Residency at Hostačov",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Hostačov, Czech Republic",
+      "deadline": "2027-01-10",
+      "startDate": "2027-01-31",
+      "availableFrom": null,
+      "detail": "For people working on how AI is changing power, policy, and society. Residents mix their own research or writing with talks and shared projects on themes from AI power concentration to forecasting for policy.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS3pqan0ppbe-OS3OY4PzyRKkv5rxv6_xX_QS7C3xDAJ-Mvw/viewform",
       "source": "AISafety.com",
       "experience": "Low",
       "status": "Check source"
@@ -8690,7 +8690,7 @@
     },
     {
       "id": "training-recUOQCM2x0v8jwqs",
-      "title": "Athena Mentorship Program",
+      "title": "Athena",
       "organisation": "",
       "category": "Fellowships & training",
       "location": "Online & Various",
@@ -8791,6 +8791,21 @@
       "url": "https://fas.org/publication/2026-ai-safety-pefs/",
       "source": "AISafety.com",
       "experience": "Mid",
+      "status": "Check source"
+    },
+    {
+      "id": "training-recmbdAXc5GfA4GAd",
+      "title": "AIxNuclear Research Fellowship",
+      "organisation": "",
+      "category": "Fellowships & training",
+      "location": "Online & San Francisco Bay Area, USA & Washington D.C., USA",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Program by the Berkeley Risk and Security Lab (BRSL) and the Council on Strategic Risks (CSR) for US citizens. Teams of AI, nuclear, and government fellows research the risks of military AI use in nuclear-armed states.",
+      "url": "https://brsl.berkeley.edu/programs/fellowship/aixnuclear-research-fellowship/",
+      "source": "AISafety.com",
+      "experience": "High",
       "status": "Check source"
     },
     {
@@ -8959,21 +8974,6 @@
       "status": "Check source"
     },
     {
-      "id": "events-recZdlNeFOYiTG6dv",
-      "title": "PauseAI Leeds – Intro Event",
-      "organisation": "PauseAI",
-      "category": "Events",
-      "location": "Leeds, UK",
-      "deadline": "2027-01-04",
-      "startDate": "2027-01-04",
-      "availableFrom": null,
-      "detail": "Covers the risks from advanced AI for anyone interested in AI safety. Includes a targeted letter-writing session where attendees take their first action toward mitigating them.",
-      "url": "https://luma.com/37s6mwv8",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
       "id": "events-recy2izpvhK8L82Ba",
       "title": "Win4AISafety Winter Challenge 2027",
       "organisation": "SAIN Utrecht",
@@ -9014,6 +9014,21 @@
       "availableFrom": null,
       "detail": "Explores how interpretability and evals could provide evidence in lawsuits over frontier AI models. Teams of AI safety researchers and legal discovery experts develop research proposals and present them.",
       "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-recZdlNeFOYiTG6dv",
+      "title": "PauseAI Leeds – Intro Event",
+      "organisation": "PauseAI",
+      "category": "Events",
+      "location": "Leeds, UK",
+      "deadline": "2027-01-09",
+      "startDate": "2027-01-09",
+      "availableFrom": null,
+      "detail": "Covers the risks from advanced AI for anyone interested in AI safety. Includes a targeted letter-writing session where attendees take their first action toward mitigating them.",
+      "url": "https://luma.com/37s6mwv8",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -9889,6 +9904,51 @@
       "status": "Check source"
     },
     {
+      "id": "funding-receNgpdmpBua9yHd",
+      "title": "Iliad: Open Call for Research Projects",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Funds new research orgs and projects meeting a high standard of scientific rigor – predictive, mathematically founded theory and methodologically mature experiments.",
+      "url": "https://www.iliad.ac/opportunity/open-call-fund-your-bet",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "funding-recyVsKgsXWCFI30j",
+      "title": "Coefficient Giving (CG): Capacity-Building",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Funds projects that support people working in AI safety, help people transition to the field, or contribute to public discourse about transformative AI.",
+      "url": "https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "funding-rec0SXnFiAo1AvHDY",
+      "title": "Coefficient Giving (CG): Technical AI Safety",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Funds research on prosaic alignment and control, more ambitious alignment approaches, and interpretability. Also funds work producing evidence about the risks posed by AI.",
+      "url": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "funding-recxhIMwGXolzWkIt",
       "title": "ISPA Inspection Prize",
       "organisation": "",
@@ -9914,21 +9974,6 @@
       "availableFrom": null,
       "detail": "$5 million for AI safety research at universities, nonprofits, and small startups. Topics include misalignment, sandbox escape, evaluation awareness, and interpretability.",
       "url": "https://www.mercor.com/careers/1d59ce50-4207-4d95-b7fd-5a01e90b0897/",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "funding-receNgpdmpBua9yHd",
-      "title": "Iliad: Open Call for Research Projects",
-      "organisation": "",
-      "category": "Funding",
-      "location": "",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "Funds new research orgs and projects meeting a high standard of scientific rigor – predictive, mathematically founded theory and methodologically mature experiments.",
-      "url": "https://www.iliad.ac/opportunity/open-call-fund-your-bet",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -10004,36 +10049,6 @@
       "availableFrom": null,
       "detail": "Funder housing the science-focused philanthropic efforts of Eric and Wendy Schmidt, which moves large amounts of funding towards AI safety via its AI institute.",
       "url": "https://www.schmidtsciences.org/trustworthy-ai/",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "funding-rec0SXnFiAo1AvHDY",
-      "title": "Coefficient Giving (CG): Technical AI Safety",
-      "organisation": "",
-      "category": "Funding",
-      "location": "",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "Funds research on prosaic alignment and control, more ambitious alignment approaches, and interpretability. Also funds work producing evidence about the risks posed by AI.",
-      "url": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "funding-recyVsKgsXWCFI30j",
-      "title": "Coefficient Giving (CG): Capacity-Building",
-      "organisation": "",
-      "category": "Funding",
-      "location": "",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "Funds projects that support people working in AI safety, help people transition to the field, or contribute to public discourse about transformative AI.",
-      "url": "https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
