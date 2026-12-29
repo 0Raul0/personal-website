@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:44:41.993Z",
+  "updatedAt": "2026-12-29T15:45:19.603Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -1888,7 +1888,7 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "* In this internship, you'll help build Robocurve's automated facility for evaluating how AI can automate work in the physical world.\n* Set up robots, lab equipment and other hardware for the evaluation facility.\n* Work alongside the technical team on building out evaluation infrastructure.\n* Keep the San Francisco office running day to day.\n* Learn about AI automating physical work by contributing hands-on across the company.",
-      "url": "https://tally.so/r/EqxRRX",
+      "url": "https://robocurve.org/careers/research-intern/",
       "source": "AISafety.com",
       "experience": "Entry-level",
       "status": "Check source"
@@ -2866,21 +2866,6 @@
       "url": "https://jobs.ashbyhq.com/far.ai/944c8ddd-8dd6-4fa2-aa54-6e8ed4fd3c15?embed=js",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
-      "status": "Check source"
-    },
-    {
-      "id": "jobs-recaB3tad8bEKfUj8",
-      "title": "Special Projects Fellow",
-      "organisation": "Secure AI Futures Lab",
-      "category": "Jobs",
-      "location": "Bengaluru, India; New Delhi, India",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll support a South Asian AI safety and governance lab in research, data analysis, operations or communications, depending on your track.\n* Support research by reviewing literature, analysing data and tracking developments in AI safety and governance.\n* Run events, coordinate vendors and build reusable systems and documentation for the lab's programmes.\n* Create blog posts, newsletters and social media conte",
-      "url": "https://secureaifutureslab.com/careers/special-projects-fellow",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
       "status": "Check source"
     },
     {
@@ -4759,21 +4744,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-rec0EejNuS0Qbcuep",
-      "title": "Events Lead, Amsterdam",
-      "organisation": "Safe AI Netherlands",
-      "category": "Jobs",
-      "location": "Amsterdam, Netherlands",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you will plan and execute the chapter's events. \n* Maintain the chapter's event presence, attract speakers, organise community life.\n* Identify opportunities for SAIN exposure to reach new audiences, strengthen the community, and inspire people into AI safety careers.\n* Plan a balanced calendar of professional events, community socials, and hackathons.",
-      "url": "https://safeainetherlands.org/open-positions#national:~:text=Events-,Events%20Lead,-6%20to%2010",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-rec90RSF3Vor8baMK",
       "title": "AI Resilience Partner",
       "organisation": "Convergent Research",
@@ -6304,21 +6274,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recjVVd7bCskaLLq0",
-      "title": "AI / Emerging Technology Security Analyst",
-      "organisation": "Alignerr",
-      "category": "Jobs",
-      "location": "Remote (Global)",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll probe frontier AI models to identify vulnerabilities and test how they respond to adversarial threats.\n* Analyze AI and LLM behavior under attack scenarios to understand exploitation risks and model weaknesses.\n* Investigate prompt injection, data leakage, model abuse, and system misuse to classify vulnerabilities and recommend mitigations.\n* Evaluate systems against security best practices and identify ",
-      "url": "https://www.alignerr.com/jobs/1ad553b6-973d-4463-b4ea-722976f54727?referral-source=linkedin-job",
-      "source": "AISafety.com",
-      "experience": "Junior (1–4 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recnxdNQ20NMH4IR2",
       "title": "Director, Evaluations",
       "organisation": "LawZero",
@@ -7399,21 +7354,6 @@
       "status": "Check source"
     },
     {
-      "id": "jobs-recnPHd4o8Cv3w1yL",
-      "title": "Research Engineer, Machine Learning",
-      "organisation": "Transluce",
-      "category": "Jobs",
-      "location": "San Francisco Bay Area, USA",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "* In this role, you'll drive progress on core LLM-based AI technology spanning RL, interpretability, and AI agents at a non-profit research lab.\n* Prototype initial ideas to reach proof of concept milestones.\n* Navigate system architecture design spaces and optimize hyperparameters.\n* Design and implement efficient training and inference pipelines.\n* Collaborate closely with a team building world-class AI analysis tools that s",
-      "url": "https://jobs.gem.com/transluce/am9icG9zdDopwPeycQ2A_eZEMCuguKM-",
-      "source": "AISafety.com",
-      "experience": "Mid (5–9 years experience)",
-      "status": "Check source"
-    },
-    {
       "id": "jobs-recaRRThg8BTNdwWz",
       "title": "Project Officer, International Coordination",
       "organisation": "General-Purpose AI Policy Lab",
@@ -7884,7 +7824,7 @@
       "organisation": "",
       "category": "Fellowships & training",
       "location": "Bay Area, USA & London, UK",
-      "deadline": null,
+      "deadline": "2027-01-16",
       "startDate": "2027-03-01",
       "availableFrom": null,
       "detail": "Mentored research in applied mathematics for alignment, preceded by a course covering the field. For PhD students, postdocs, and researchers of equivalent experience. About half of fellows go on to a research extension.",
@@ -8959,21 +8899,6 @@
       "status": "Check source"
     },
     {
-      "id": "events-reczfT9cFKaIXrAnd",
-      "title": "AI & You Interactive Film Screening",
-      "organisation": "PauseAI UK",
-      "category": "Events",
-      "location": "Online",
-      "deadline": "2026-12-28",
-      "startDate": "2026-12-28",
-      "availableFrom": null,
-      "detail": "Screening of a viewer-led film introducing AI safety concepts and explaining recent events like the Hugging Face incident and encryption breakdowns. For people who have heard about AI risk but don't know where to start.",
-      "url": "https://luma.com/vl7njt4p",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
       "id": "events-recAuu901fgvmutjl",
       "title": "PauseAI en Español: How to Talk About AI Risk and the Pause",
       "organisation": "PauseAI en Español",
@@ -9034,6 +8959,21 @@
       "status": "Check source"
     },
     {
+      "id": "events-recSSSeP8TFb9WH5n",
+      "title": "[VASH] Vancouver AI Safety Weekly Meetup & Coworking",
+      "organisation": "Vancouver AI Safety Hub (VASH)",
+      "category": "Events",
+      "location": "Vancouver, Canada",
+      "deadline": "2027-01-07",
+      "startDate": "2027-01-07",
+      "availableFrom": null,
+      "detail": "For people working in AI safety, exploring the field, or looking to connect with the local community. Casual space to meet people, exchange ideas, and catch up, with no formal agenda or preparation needed.",
+      "url": "https://luma.com/52ihhv9g",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "events-recTGFh7oGiV0R9D0",
       "title": "Meetup: Academics pivoting to AIS (PhD)",
       "organisation": "AI Safety San Francisco",
@@ -9044,21 +8984,6 @@
       "availableFrom": null,
       "detail": "Informal evening for researchers considering a move into AI safety to meet others doing the same. Limited to people with a PhD-level or traditional research background.",
       "url": "https://luma.com/aisafety-academics",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
-      "id": "events-rec0RamZ2cBiwHhpb",
-      "title": "Legal Discovery x Interpretability and Evals Research Sprint",
-      "organisation": "AI Plans",
-      "category": "Events",
-      "location": "Online",
-      "deadline": "2027-01-08",
-      "startDate": "2027-01-08",
-      "availableFrom": null,
-      "detail": "Explores how interpretability and evals could provide evidence in lawsuits over frontier AI models. Teams of AI safety researchers and legal discovery experts develop research proposals and present them.",
-      "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -9209,6 +9134,21 @@
       "availableFrom": null,
       "detail": "Covers why the mathematics professor at Chalmers University of Technology now supports pausing AI, and how much time is left to prevent an AI catastrophe. Includes advice for students interested in advocacy.",
       "url": "https://luma.com/8ee57pyu",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "events-rec0RamZ2cBiwHhpb",
+      "title": "Legal Discovery x Interpretability and Evals Research Sprint",
+      "organisation": "AI Plans",
+      "category": "Events",
+      "location": "Online",
+      "deadline": "2027-01-23",
+      "startDate": "2027-01-23",
+      "availableFrom": null,
+      "detail": "Explores how interpretability and evals could provide evidence in lawsuits over frontier AI models. Teams of AI safety researchers and legal discovery experts develop research proposals and present them.",
+      "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -10099,6 +10039,21 @@
       "status": "Check source"
     },
     {
+      "id": "funding-recBHRCZQbuwM0L8X",
+      "title": "The Juniper Fellowship",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Funds experienced founders to go full time on a company or nonprofit in AI safety, including those who don't have an idea yet. Run by Juniper Foundation.",
+      "url": "https://juniper.xyz/fellows/",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "funding-recRSD1eOBwxRIHC6",
       "title": "Institute for Progress (IFP): The Launch Sequence",
       "organisation": "",
@@ -10114,6 +10069,21 @@
       "status": "Check source"
     },
     {
+      "id": "funding-recdfBfOiebZnJ4QH",
+      "title": "Ergo Impact",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Advises philanthropists and recommends grants in AI safety, finding teams itself. Has helped incubate several AI safety organizations.",
+      "url": "https://ergoimpact.org/",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "funding-recwSJuaJ56O5EbI6",
       "title": "BlueDot Impact: Rapid Grants",
       "organisation": "",
@@ -10124,6 +10094,21 @@
       "availableFrom": null,
       "detail": "Grants of up to $20k for work on AI safety research, field-building, talent acceleration, events etc.",
       "url": "https://bluedot.org/grants/rapid",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
+      "id": "funding-recRrsXrIMl4LyeRt",
+      "title": "Owain Evans Fellowship in AI Safety",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": "2027-01-15",
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Annual award by the AI Safety Foundation (AISF) for a PhD candidate or postdoc in Canada who researches AI safety. The fellow presents their work at a student AI conference.",
+      "url": "https://aisfoundation.ai/owain-evans-fellowship",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -10204,8 +10189,23 @@
       "status": "Check source"
     },
     {
+      "id": "funding-rectcun1btK0KGsUV",
+      "title": "AI Safety Whistleblower Legal Defense Fund",
+      "organisation": "",
+      "category": "Funding",
+      "location": "",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "Covers attorney, court, and expert fees for whistleblowers and their supporters, prioritizing frontier AI cases. Run by Legal Advocates for Safe Science and Technology (LASST).",
+      "url": "https://lasst.org/ai-safety-whistleblower-legal-defense-fund",
+      "source": "AISafety.com",
+      "experience": "",
+      "status": "Check source"
+    },
+    {
       "id": "funding-recPOzET1fS2gQyf6",
-      "title": "AI Forge",
+      "title": "SI Forge",
       "organisation": "",
       "category": "Funding",
       "location": "",
@@ -10213,7 +10213,7 @@
       "startDate": null,
       "availableFrom": null,
       "detail": "Joint DARPA and NSF program funding US university-led research on interpretability, control, and adversarial robustness for national security applications.",
-      "url": "https://www.darpa.mil/news/2026/ai-forge-accelerating-ai-breakthroughs-national-security",
+      "url": "https://www.darpa.mil/research/programs/si-forge",
       "source": "AISafety.com",
       "experience": "",
       "status": "Check source"
@@ -10234,21 +10234,6 @@
       "status": "Check source"
     },
     {
-      "id": "funding-rect5zmyCqlLsujk1",
-      "title": "Founders Pledge",
-      "organisation": "",
-      "category": "Funding",
-      "location": "",
-      "deadline": null,
-      "startDate": null,
-      "availableFrom": null,
-      "detail": "Helping entrepreneurs direct their charitable giving where it will do the most good, including (but not limited to) AI safety.",
-      "url": "https://www.founderspledge.com/requests-for-funding",
-      "source": "AISafety.com",
-      "experience": "",
-      "status": "Check source"
-    },
-    {
       "id": "funding-reckM3ExOCxw1TruI",
       "title": "Halcyon Futures",
       "organisation": "",
@@ -10257,7 +10242,7 @@
       "deadline": null,
       "startDate": null,
       "availableFrom": null,
-      "detail": "Fast grants/investments of up to $5M for new technical research nonprofits/for-profits advancing AI safety.",
+      "detail": "Makes grants and investments to back founders working on AI safety, cybersecurity, and biosecurity. Also incubates new projects.",
       "url": "https://halcyonfutures.org/",
       "source": "AISafety.com",
       "experience": "",
