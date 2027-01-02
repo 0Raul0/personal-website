@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:48:33.725Z",
+  "updatedAt": "2027-01-02T14:26:47.250Z",
   "source": "https://aisafety.com/api/v1/",
   "failures": [],
   "listings": [
@@ -1951,6 +1951,36 @@
       "url": "https://www.cooperativeai.com/job-listing/research-strategist",
       "source": "AISafety.com",
       "experience": "Mid (5–9 years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recT0JJ216zZu5B1v",
+      "title": "Chief of Staff",
+      "organisation": "Augur",
+      "category": "Jobs",
+      "location": "USA; Australia; Canada; UK; New Zealand",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll work as a close partner to Augur's CEO in running and growing an organization that researches the frontier AI supply chain.\n* Partner with the CEO to build Augur's hiring process, and eventually run hiring end to end.\n* Work on high-impact research and analysis that feeds into the agendas of those Augur advises.\n* Develop and carry out strategies to get Augur's research in front of new stakeholders.\n* Fi",
+      "url": "https://jobs.ashbyhq.com/augurai/5d8469e7-9f15-43fb-bc10-cdd1dbb4045f",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
+      "status": "Check source"
+    },
+    {
+      "id": "jobs-recByZaE6DBFiZeQh",
+      "title": "Research Strategy and Operations Lead",
+      "organisation": "Augur",
+      "category": "Jobs",
+      "location": "USA; Australia; Canada; UK; New Zealand",
+      "deadline": null,
+      "startDate": null,
+      "availableFrom": null,
+      "detail": "* In this role, you'll manage Augur's research projects on the frontier AI supply chain and the operations behind them, working with the CEO and research team.\n* Plan projects with researchers and make sure milestones and deliverables are met.\n* Meet researchers weekly to give feedback and guidance on their work.\n* Run team operations such as payroll, scheduling, meetings and retreats, using AI to streamline processes.\n* Contr",
+      "url": "https://jobs.ashbyhq.com/augurai/ea330db5-68bc-43cf-a8f0-6278b5e76094",
+      "source": "AISafety.com",
+      "experience": "Mid (5–9 years experience), Senior (10+ years experience)",
       "status": "Check source"
     },
     {
@@ -8213,7 +8243,7 @@
       "title": "Anthropic Fellows Program",
       "organisation": "",
       "category": "Fellowships & training",
-      "location": "Online & Berkeley, USA & London, UK + more",
+      "location": "Online & San Francisco, USA",
       "deadline": null,
       "startDate": null,
       "availableFrom": null,
